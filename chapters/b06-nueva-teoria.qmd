@@ -1,0 +1,25 @@
+---
+title: "B6. Nueva teoría del comercio internacional"
+---
+
+::: {.callout-warning title="Capítulo en elaboración"}
+Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+:::
+
+## Ejemplo peruano previsto
+
+Economías de escala y diferenciación: agroexportaciones no tradicionales.
+
+## Estructura del tema
+
+Cada tema sigue la plantilla del libro:
+
+1. Introducción.
+2. Sección 1: concepto y teoría.
+3. Sección 2: desarrollo formal o institucional.
+4. Sección 3: evidencia empírica y aplicación al Perú.
+5. Conclusiones: aspectos positivos y limitaciones.
+
+## Referencia al capítulo original
+
+El tema equivalente del libro de Arturo Lorenzo se encuentra en [B6. Nueva teoría del comercio internacional](https://librovol1.arturolorenzo.com/chapters/b06-nueva-teoria.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.

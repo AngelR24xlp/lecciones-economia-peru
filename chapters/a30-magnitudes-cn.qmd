@@ -1,0 +1,89 @@
+---
+title: "A30. Magnitudes macroeconómicas y contabilidad nacional"
+---
+
+## Introducción
+
+La **contabilidad nacional** ordena la actividad de una economía en un sistema de cuentas coherente. Su magnitud central es el **producto bruto interno (PBI)**, el valor de los bienes y servicios finales producidos en un territorio durante un periodo. En el Perú, el INEI elabora las cuentas nacionales.
+
+El tema responde a tres preguntas: ¿de cuántas formas se mide el PBI?, ¿cómo se separan crecimiento real e inflación?, ¿qué relación hay entre producción, gasto y balanza comercial?
+
+## 1. Tres enfoques para medir el PBI
+
+### 1.1 Producción, gasto e ingreso
+
+El mismo PBI puede calcularse de tres maneras equivalentes:
+
+- **Producción**: suma del valor agregado de todos los sectores (minería, manufactura, comercio, construcción, etc.).
+- **Gasto**: $Y = C + I + G + X - M$.
+- **Ingreso**: remuneraciones, excedente de explotación e impuestos netos de subvenciones.
+
+### 1.2 PBI y PNB
+
+El **PBI** mide lo producido dentro del territorio, sea quien sea el propietario de los factores. El **producto nacional bruto (PNB)** suma además la renta que los residentes reciben del exterior y resta la que los no residentes se llevan. En economías con mucha inversión extranjera, las utilidades que se remiten al exterior hacen que el PNB sea menor que el PBI.
+
+::: {.callout-tip title="Ejercicio con una economía ilustrativa (S/ miles de millones)"}
+$C=620$, $I=180$, $G=150$, $X=260$, $M=210$.
+
+$$Y = 620+180+150+260-210 = 1\,000$$
+
+La balanza comercial es $X-M=50$, y representa el 5 % del PBI. Si $X$ sube 20 y $M$ sube 5, el PBI sube 15, porque solo cuenta la diferencia neta.
+:::
+
+## 2. PBI real, nominal y crecimiento
+
+### 2.1 Del PBI nominal al real
+
+El PBI nominal valora la producción a precios corrientes y mezcla cantidades con precios. El **PBI real** la valora a precios de un año base y aísla las cantidades. El **deflactor implícito** del PBI es:
+
+$$
+P_t^{PBI} = \frac{Y_t^{nominal}}{Y_t^{real}}
+$$
+
+y su variación es una medida de inflación más amplia que el IPC.
+
+### 2.2 El crecimiento
+
+La tasa de crecimiento real es $g_t = Y_t/Y_{t-1}-1$. Se informa interanual (mes o trimestre frente al mismo periodo del año anterior) y para el año completo.
+
+::: {.callout-note title="Ejemplo para el Perú: el PBI de 2025"}
+Según el INEI, la economía peruana creció **3,44 % en 2025**. En diciembre de 2025 la producción creció 3,83 % interanual y el PBI acumuló 24 meses de expansión continua. Ese mes destacaron construcción (+12,01 %), comercio (+4,89 %) y manufactura (+4,58 %), y cayeron minería e hidrocarburos (−2,18 %).[^1]
+
+El dato anual es una variación real, ya descontado el efecto de los precios, y el dato de diciembre es una variación interanual de un solo mes. No deben compararse sin aclarar ese horizonte.
+:::
+
+## 3. Producción, gasto y sector externo
+
+### 3.1 Balanza comercial como parte de la identidad
+
+El término $X-M$ del gasto es el saldo externo. En 2025, la balanza comercial peruana tuvo un superávit de **US$ 34 573 millones**, con exportaciones de **US$ 93 078 millones**.[^2]
+
+::: {.callout-tip title="Cálculo: importaciones implícitas"}
+Como el saldo es $X-M$:
+
+$$M = 93\,078 - 34\,573 = 58\,505 \text{ millones de US\$}$$
+
+El superávit equivale a $34\,573/93\,078 \approx 37{,}1\,\%$ de las exportaciones. Estos montos son de la balanza comercial en dólares, y no equivalen al $X-M$ de las cuentas nacionales, que se expresa en soles y tiene otra cobertura y valoración.
+:::
+
+### 3.2 Lectura conjunta
+
+Un PBI que crece con superávit comercial elevado suele reflejar un buen ciclo de precios de exportación. Pero el crecimiento del PBI depende de las cantidades, y los precios solo elevan el ingreso nacional si mejoran los términos de intercambio.
+
+## Conclusiones
+
+**Aspectos positivos.** Las cuentas nacionales ofrecen un marco coherente, que concilia producción, gasto e ingreso y permite comparar países y periodos.
+
+**Limitaciones.** El PBI no mide la informalidad completa, el trabajo doméstico no remunerado ni el deterioro ambiental. El PBI real depende del año base. Y el crecimiento no equivale al bienestar.
+
+## Ejercicios
+
+1. Calcula el PBI de una economía con $C=500$, $I=120$, $G=100$, $X=180$ y $M=150$.
+2. Si el PBI nominal crece 7 % y el real 3 %, ¿cuánto crece el deflactor?
+3. Explica la diferencia entre el dato anual de 3,44 % y el dato de diciembre de 3,83 %.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Economía peruana registró un crecimiento de 3,44 % anual al cierre del 2025». <https://elperuano.pe/noticia/289262-economia-peruana-registro-un-crecimiento-de-344-anual-al-cierre-del-2025>. Datos a noviembre de 2026.
+
+[^2]: Andina, «BCR: Perú cierra el 2025 con superávit comercial de US$ 34 573 millones». <https://andina.pe/agencia/noticia-bcr-peru-cierra-2025-superavit-comercial-34573-millones-1063696.aspx>.

@@ -1,0 +1,50 @@
+---
+title: "Prefacio"
+---
+
+# Lecciones de economía general e internacional: edición Perú
+
+Este libro adapta al contexto peruano el manual abierto [*Lecciones de economía general e internacional*](https://librovol1.arturolorenzo.com/) de Arturo Lorenzo. Conserva su ordenación en dos partes y sus bloques conceptuales, y sustituye la perspectiva española y europea por **ejemplos prácticos con datos y casos del Perú**: el BCRP, el INEI, el MEF, la SBS, los organismos reguladores, la agroexportación, la minería y los tratados comerciales del país.
+
+::: {.callout-important title="Estado de la obra"}
+Es una **primera versión en construcción**. Se publican el índice completo y **nueve capítulos redactados**; el resto son esqueletos con el ejemplo peruano previsto. Los capítulos nuevos son texto propio: no reproducen el del libro original.
+:::
+
+## Cómo está organizado el libro
+
+El índice sigue el del libro original (88 temas, sin los temas A31 y B40, que el autor original tampoco incluye), agrupados en bloques:
+
+- **Parte A: Economía General.** Pensamiento económico, microeconomía, economía laboral y macroeconomía.
+- **Parte B: Economía Financiera, Internacional y de la Unión Europea.** Empresa y finanzas, comercio internacional, sistema económico internacional y Unión Europea. En esta edición, el bloque de la Unión Europea se mantiene para facilitar la comparación y se vincula con el acuerdo comercial Perú-UE.
+
+## Cómo está organizado cada tema
+
+Cada capítulo sigue una plantilla estable:
+
+1. **Introducción** con la pregunta que resuelve el tema.
+2. **Tres secciones**: concepto y teoría, desarrollo formal o institucional, y evidencia y aplicación.
+3. **Ejemplo práctico para el Perú**, en un recuadro, con cálculos paso a paso.
+4. **Conclusiones**, con aspectos positivos y limitaciones.
+5. **Ejercicios** y **fuentes de datos**.
+
+## Capítulos redactados {#capítulos-redactados}
+
+| Tema | Ejemplo peruano |
+|---|---|
+| [A8. Teoría de la demanda del consumidor](chapters/a08-consumidor.qmd) | Hogar limeño ante el alza de alimentos; IGV |
+| [A20. Regulación](chapters/a20-regulacion.qmd) | OSIPTEL, OSITRAN, SUNASS y OSINERGMIN; tarifas con tope de precios |
+| [A30. Magnitudes macroeconómicas y contabilidad nacional](chapters/a30-magnitudes-cn.qmd) | PBI 2025 y balanza comercial |
+| [A36. Política monetaria I](chapters/a36-politica-monetaria-i.qmd) | Metas de inflación del BCRP y tasa de referencia de noviembre de 2026 |
+| [A39. Déficit público](chapters/a39-deficit.qmd) | Regla fiscal peruana y dinámica de la deuda |
+| [A41. Inflación](chapters/a41-inflacion.qmd) | IPC de Lima Metropolitana, octubre de 2026 |
+| [B2. Decisiones de inversión](chapters/b02-inversion.qmd) | VAN y TIR de un proyecto agroexportador |
+| [B5. Teoría del comercio internacional](chapters/b05-tnc-comercio.qmd) | Exportaciones peruanas 2025: precios frente a volumen |
+| [B15. Regímenes cambiarios](chapters/b15-regimenes-cambiarios.qmd) | Flotación administrada y compras de dólares del BCRP |
+
+## Datos y cifras
+
+Las cifras reales proceden de fuentes oficiales o de medios que las citan, con enlace en cada capítulo y fecha de corte a noviembre de 2026. Las cifras **ilustrativas** (hogares, empresas o proyectos hipotéticos) se identifican siempre como tales y están pensadas para practicar el cálculo, no para describir una realidad concreta.
+
+## Licencia y atribución
+
+La obra se distribuye bajo [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es), la misma licencia del libro original. Es una obra derivada **no oficial**: no cuenta con el aval del autor original. Los detalles están en [Edición y licencia](creditos.qmd).

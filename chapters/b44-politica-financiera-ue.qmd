@@ -1,0 +1,25 @@
+---
+title: "B44. Política macroeconómica II: la Unión Bancaria y la Unión de los Mercados de Capitales"
+---
+
+::: {.callout-warning title="Capítulo en elaboración"}
+Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+:::
+
+## Ejemplo peruano previsto
+
+Lecciones para la integración financiera de la Alianza del Pacífico (MILA).
+
+## Estructura del tema
+
+Cada tema sigue la plantilla del libro:
+
+1. Introducción.
+2. Sección 1: concepto y teoría.
+3. Sección 2: desarrollo formal o institucional.
+4. Sección 3: evidencia empírica y aplicación al Perú.
+5. Conclusiones: aspectos positivos y limitaciones.
+
+## Referencia al capítulo original
+
+El tema equivalente del libro de Arturo Lorenzo se encuentra en [B44. Política macroeconómica II: la Unión Bancaria y la Unión de los Mercados de Capitales](https://librovol1.arturolorenzo.com/chapters/b44-politica-financiera-ue.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.

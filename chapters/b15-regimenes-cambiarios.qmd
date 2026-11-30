@@ -1,0 +1,81 @@
+---
+title: "B15. Regímenes cambiarios"
+---
+
+## Introducción
+
+Un **régimen cambiario** es el conjunto de reglas con que un país determina su tipo de cambio. Va desde la fijación estricta hasta la libre flotación, con soluciones intermedias. La elección condiciona la política monetaria, la estabilidad financiera y la competitividad.
+
+El tema responde a tres preguntas: qué regímenes existen, qué restricciones impone el trilema de la política económica y cómo funciona el régimen peruano.
+
+## 1. Tipología de regímenes
+
+- **Tipo de cambio fijo** (caja de conversión, dolarización oficial): máxima credibilidad, pero se pierde la política monetaria propia.
+- **Regímenes intermedios** (bandas, paridades deslizantes): combinan ancla y flexibilidad.
+- **Flotación**: el tipo de cambio lo fija el mercado. Puede ser **libre** o **administrada** (con intervención del banco central para atenuar la volatilidad).
+
+### 1.1 El trilema
+
+Un país no puede tener a la vez: (1) tipo de cambio fijo, (2) libre movilidad de capitales y (3) política monetaria autónoma. Debe renunciar a uno.
+
+## 2. El régimen peruano
+
+### 2.1 Flotación con intervención
+
+El Perú combina:
+
+- libre movilidad de capitales,
+- política monetaria autónoma con **metas de inflación** (véase [A36](a36-politica-monetaria-i.qmd)),
+- un tipo de cambio **flexible**, con **intervención** del BCRP para reducir la volatilidad excesiva.
+
+### 2.2 Por qué intervenir: la dolarización financiera
+
+Parte de los créditos y depósitos del sistema financiero peruano está en dólares. Una depreciación brusca encarece las deudas en dólares de quienes ganan en soles, y puede dañar sus balances. Ese **efecto hoja de balance** justifica atenuar los movimientos bruscos aunque el régimen sea flexible. La intervención se hace comprando o vendiendo dólares en el mercado spot y con instrumentos como los swaps cambiarios.
+
+## 3. Aplicación: el sol y las compras de dólares
+
+::: {.callout-note title="Ejemplo para el Perú: apreciación del sol y compras del BCRP"}
+Al 19 de febrero de 2026, el BCRP reportó un tipo de cambio de **S/ 3,360 por dólar**, y el sol se había apreciado **9,02 %** en los últimos 12 meses. En **enero de 2026**, el BCRP compró **US$ 3 384 millones** en el mercado spot, frente a US$ 2 750 millones en los dos últimos meses de 2025. Scotiabank estimó que, sin esa intervención, el tipo de cambio podría haber llegado a S/ 3,30 o menos.[^1]
+:::
+
+### 3.1 Efecto monetario de la compra de dólares
+
+::: {.callout-tip title="Cálculo: soles que inyecta la compra"}
+A un tipo de cambio de referencia de S/ 3,36 (el de febrero, por simplicidad):
+
+$$3\,384 \times 3{,}36 \approx 11\,370 \text{ millones de soles}$$
+
+Comprar dólares **inyecta soles** al sistema. Para que la compra no relaje la política monetaria, el BCRP puede **esterilizar**, retirando esos soles con certificados de depósito u otros instrumentos. Así separa la política cambiaria de la política monetaria.
+:::
+
+### 3.2 Tipo de cambio real
+
+El tipo de cambio real $q = e\,P^*/P$ compara precios internos y externos. Su variación aproximada es:
+
+$$
+\Delta q \approx \Delta e + \pi^* - \pi
+$$
+
+::: {.callout-tip title="Ejercicio ilustrativo"}
+Si el tipo de cambio nominal no cambia ($\Delta e=0$), la inflación interna es de 5,25 % y la externa de 2,5 % (cifra hipotética):
+
+$$\frac{1{,}025}{1{,}0525}-1 \approx -2{,}6\,\%$$
+
+El tipo de cambio real se aprecia 2,6 %. Una inflación mayor que la de los socios, con un tipo de cambio nominal estable, resta competitividad a los exportadores.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** La flotación administrada permite que el tipo de cambio absorba choques externos y conserva una política monetaria propia. La intervención atenúa los efectos de balance de la dolarización.
+
+**Limitaciones.** Intervenir de forma sostenida contra una tendencia puede generar expectativas de un nivel «defendido» y costos de esterilización. Los efectos reales de la depreciación dependen del grado de dolarización y de la estructura del comercio.
+
+## Ejercicios
+
+1. Con una compra de US$ 500 millones a S/ 3,40, ¿cuántos soles se inyectan?
+2. Explica por qué la dolarización financiera limita la flexibilidad cambiaria.
+3. Si el sol se aprecia 9 % y la inflación interna supera a la externa, ¿qué ocurre con el tipo de cambio real?
+
+## Fuentes de datos
+
+[^1]: El Peruano, «El sol se aprecia 9,02 % frente al dólar en un año». <https://www.elperuano.pe/noticia/289590-el-sol-se-aprecia-902-frente-al-dolar-en-un-ano>. Datos a noviembre de 2026; cifras al 19 de febrero de 2026.

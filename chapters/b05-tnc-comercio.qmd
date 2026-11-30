@@ -1,0 +1,79 @@
+---
+title: "B5. Teoría del comercio internacional"
+---
+
+## Introducción
+
+La teoría del comercio internacional explica **por qué los países comercian**, **qué intercambian** y **quién gana**. Para el Perú, que exporta metales, productos agrícolas y pesqueros e importa bienes de capital y de consumo, es la base para entender su patrón de especialización.
+
+El tema responde a tres preguntas: qué determina la ventaja comparativa, cómo se reparten las ganancias del comercio y cómo se descompone el crecimiento de las exportaciones.
+
+## 1. Ventaja comparativa (Ricardo)
+
+### 1.1 La idea
+
+Un país tiene **ventaja comparativa** en un bien si su costo de oportunidad de producirlo es menor que el de su socio. Aunque un país sea más productivo en todo (ventaja absoluta), el comercio beneficia a ambos si cada uno se especializa en el bien de menor costo de oportunidad.
+
+### 1.2 Ejemplo numérico
+
+::: {.callout-tip title="Ejercicio ilustrativo: cobre y paltas"}
+Cada país dispone de 120 horas de trabajo. Datos hipotéticos de horas por unidad:
+
+| | Cobre (t) | Paltas (t) |
+|---|---|---|
+| Perú | 4 | 3 |
+| Socio | 6 | 2 |
+
+- **Costo de oportunidad del cobre**: Perú $4/3 \approx 1{,}33$ paltas por tonelada de cobre; socio $6/2 = 3$ paltas. El Perú tiene ventaja comparativa en **cobre** y el socio en **paltas**.
+- **Autarquía**: el Perú produce y consume 15 de cobre y 20 de paltas ($15\cdot4+20\cdot3=120$ horas). El socio produce y consume 10 de cobre y 30 de paltas ($10\cdot6+30\cdot2=120$).
+- **Con especialización**: el Perú produce 30 de cobre y el socio 60 de paltas. Intercambian 10 de cobre por 20 de paltas (precio de 2 paltas por cobre, entre 1,33 y 3).
+- **Resultado**: el Perú consume 20 de cobre y 20 de paltas, y el socio 10 de cobre y 40 de paltas. Ambos mejoran frente a la autarquía.
+:::
+
+## 2. Dotación de factores (Heckscher-Ohlin)
+
+### 2.1 El modelo
+
+El patrón de comercio depende de la **abundancia relativa de factores**: un país exporta el bien que usa intensivamente su factor abundante. Si el Perú es relativamente abundante en recursos naturales y tierra para riego, el modelo anticipa exportaciones de minerales y de productos agrícolas.
+
+### 2.2 Efectos sobre el ingreso
+
+El teorema de **Stolper-Samuelson** indica que el precio relativo del bien exportado sube y beneficia al factor que se usa de forma intensiva en él, y perjudica al otro. El comercio crea ganadores y perdedores dentro de cada país, aunque las ganancias totales sean positivas.
+
+## 3. Evidencia: exportaciones del Perú en 2025
+
+::: {.callout-note title="Ejemplo para el Perú: precios frente a volumen"}
+Según el BCRP, las exportaciones de bienes del Perú sumaron **US$ 93 078 millones** en 2025, un **21,8 %** más que el año previo, con un superávit comercial de US$ 34 573 millones.[^1]
+
+El crecimiento se puede descomponer en un efecto de precios y otro de volumen. Los precios de exportación subieron **16,7 %** (el oro, 43,6 %, y el cobre, 24,2 %) y los volúmenes **4,4 %**:
+
+$$
+(1+0{,}167)\times(1+0{,}044) - 1 \approx 21{,}8\,\%
+$$
+
+Es decir, la mayor parte del aumento viene de **precios**, no de más cantidad. Los volúmenes los impulsaron las frutas (arándanos, paltas, uvas), el cacao, los productos pesqueros, el oro y la recuperación del zinc.
+:::
+
+### 3.1 Qué implica para el patrón de comercio
+
+El resultado respalda una especialización en recursos naturales: los precios de los metales mueven buena parte de los ingresos externos. A la vez, el dinamismo de las frutas y del cacao muestra una especialización agrícola de mayor valor.
+
+### 3.2 Política comercial
+
+El Perú ha abierto su economía con acuerdos comerciales, entre ellos con Estados Unidos (en vigor desde 2009) y con China (desde 2010). Para la teoría, esos acuerdos amplían el mercado en que las ventajas comparativas se aprovechan, aunque la distribución de ganancias y pérdidas sigue exigiendo políticas complementarias.
+
+## Conclusiones
+
+**Aspectos positivos.** El modelo ricardiano y el de dotación de factores explican de forma sencilla por qué el comercio genera ganancias mutuas y qué bienes tiende a exportar cada país. La descomposición precio-volumen permite interpretar los datos de exportaciones.
+
+**Limitaciones.** Los modelos asumen mercados competitivos, factores inmóviles entre países y sin economías de escala. No explican el comercio intraindustrial (véase [B6](b06-nueva-teoria.qmd)). Y un superávit sostenido por precios es vulnerable a su reversión.
+
+## Ejercicios
+
+1. En el ejemplo de cobre y paltas, ¿entre qué precios relativos es beneficioso el comercio para ambos?
+2. Si los precios de exportación suben 10 % y los volúmenes caen 2 %, ¿cuánto varía el valor exportado?
+3. ¿Qué factor gana y cuál pierde en el Perú si sube el precio de los bienes agrícolas, según Stolper-Samuelson?
+
+## Fuentes de datos
+
+[^1]: Andina, «BCR: Perú cierra el 2025 con superávit comercial de US$ 34 573 millones». <https://andina.pe/agencia/noticia-bcr-peru-cierra-2025-superavit-comercial-34573-millones-1063696.aspx>. Datos a noviembre de 2026.

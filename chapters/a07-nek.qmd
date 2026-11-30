@@ -1,0 +1,25 @@
+---
+title: "A7. La nueva economía keynesiana"
+---
+
+::: {.callout-warning title="Capítulo en elaboración"}
+Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+:::
+
+## Ejemplo peruano previsto
+
+Rigideces de precios y salarios: remuneración mínima vital y negociación colectiva.
+
+## Estructura del tema
+
+Cada tema sigue la plantilla del libro:
+
+1. Introducción.
+2. Sección 1: concepto y teoría.
+3. Sección 2: desarrollo formal o institucional.
+4. Sección 3: evidencia empírica y aplicación al Perú.
+5. Conclusiones: aspectos positivos y limitaciones.
+
+## Referencia al capítulo original
+
+El tema equivalente del libro de Arturo Lorenzo se encuentra en [A7. La nueva economía keynesiana](https://librovol1.arturolorenzo.com/chapters/a07-nek.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.

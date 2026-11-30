@@ -1,0 +1,25 @@
+---
+title: "A13. Economía de la información"
+---
+
+::: {.callout-warning title="Capítulo en elaboración"}
+Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+:::
+
+## Ejemplo peruano previsto
+
+Selección adversa en el seguro de salud (EsSalud, SIS, privados) y en el crédito informal.
+
+## Estructura del tema
+
+Cada tema sigue la plantilla del libro:
+
+1. Introducción.
+2. Sección 1: concepto y teoría.
+3. Sección 2: desarrollo formal o institucional.
+4. Sección 3: evidencia empírica y aplicación al Perú.
+5. Conclusiones: aspectos positivos y limitaciones.
+
+## Referencia al capítulo original
+
+El tema equivalente del libro de Arturo Lorenzo se encuentra en [A13. Economía de la información](https://librovol1.arturolorenzo.com/chapters/a13-informacion.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.

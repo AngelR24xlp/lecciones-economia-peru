@@ -1,0 +1,83 @@
+---
+title: "A8. Teoría de la demanda del consumidor"
+---
+
+## Introducción
+
+La teoría del consumidor explica cómo un hogar reparte su presupuesto entre bienes cuando tiene preferencias y enfrenta precios. De ella salen las **curvas de demanda** y la respuesta de las compras a cambios en precios e ingresos.
+
+El tema responde a tres preguntas: cuál es la elección óptima, cómo se descompone el efecto de un cambio de precio y cuánto pierde el consumidor cuando sube el precio de un bien básico.
+
+## 1. La elección óptima
+
+### 1.1 El problema
+
+El consumidor maximiza su utilidad sujeta a su restricción presupuestaria:
+
+$$
+\max_{x,y}\; U(x,y) \quad \text{s.a.} \quad p_x x + p_y y = m
+$$
+
+En el óptimo, la relación marginal de sustitución iguala al cociente de precios, $RMS = p_x/p_y$. Con una función Cobb-Douglas $U = x^{\alpha}y^{1-\alpha}$, las demandas son:
+
+$$
+x^* = \alpha\,\frac{m}{p_x}, \qquad y^* = (1-\alpha)\,\frac{m}{p_y}
+$$
+
+El parámetro $\alpha$ es la **proporción del gasto** destinada al bien $x$.
+
+### 1.2 Impuestos sobre el consumo
+
+Un impuesto proporcional eleva el precio que paga el consumidor. En el Perú, el IGV (incluido el Impuesto de Promoción Municipal) es de 18 %. Un bien con precio antes de impuestos de S/ 100 cuesta S/ 118 al consumidor final, y su demanda responde al precio con impuesto.
+
+## 2. Efecto sustitución y efecto ingreso
+
+### 2.1 La descomposición de Slutsky
+
+Cuando sube el precio de $x$, la cantidad demandada cae por dos motivos:
+
+- **efecto sustitución**: $x$ se vuelve relativamente más caro y se sustituye por otros bienes, manteniendo constante la utilidad;
+- **efecto ingreso**: el poder adquisitivo del hogar baja.
+
+### 2.2 Aplicación numérica
+
+::: {.callout-tip title="Ejercicio ilustrativo: hogar limeño y alimentos"}
+Un hogar tiene un ingreso mensual $m=\text{S/ }3\,000$ y gasta una proporción $\alpha=0{,}40$ en alimentos ($x$). El bien $y$ resume el resto del consumo, con $p_y=1$. El precio del índice de alimentos es $p_x=10$ y sube a $12$ (+20 %, un aumento exagerado a propósito para ver el efecto).
+
+- **Antes**: $x^* = 0{,}4\cdot 3\,000/10 = 120$ unidades; $y^*=0{,}6\cdot3\,000 = 1\,800$.
+- **Después**: $x^* = 0{,}4\cdot3\,000/12 = 100$ unidades; $y^*$ no cambia (en la Cobb-Douglas el gasto en cada bien es una proporción fija).
+- **Descomposición de la caída de 20 unidades**: efecto sustitución $\approx -12{,}4$ y efecto ingreso $\approx -7{,}6$.
+- **Pérdida de bienestar**: para recuperar la utilidad inicial al nuevo precio, el hogar necesitaría un ingreso de unos **S/ 3 227**, es decir, **S/ 227 más (≈ 7,6 % de su ingreso)**. Esa es la **variación compensatoria**.
+:::
+
+## 3. Aplicación al Perú: alimentos y hogares
+
+### 3.1 La ley de Engel
+
+Los hogares de menores ingresos destinan una proporción mayor de su gasto a alimentos. Por eso un mismo aumento del precio de los alimentos **pesa más** en los hogares pobres. La Encuesta Nacional de Hogares (ENAHO) del INEI permite medir esas proporciones por nivel de gasto.
+
+::: {.callout-note title="Ejemplo para el Perú: alimentos en octubre de 2026"}
+En octubre de 2026, el rubro de alimentos y bebidas no alcohólicas del IPC de Lima Metropolitana subió **1,62 %** en el mes, y el IPC general **0,57 %**.[^1] Con el modelo de este capítulo, un hogar con $\alpha$ alto sufre una pérdida mayor que uno con $\alpha$ bajo ante el mismo aumento de precio.
+:::
+
+### 3.2 Implicaciones de política
+
+- Las **transferencias** compensan el efecto ingreso, pero no el efecto sustitución.
+- Una **exoneración** o rebaja de impuestos a bienes básicos reduce el precio, y es más progresiva si estos bienes pesan más en los hogares pobres.
+- Medir bien la inflación por estratos importa, porque la canasta del promedio de Lima no representa a todos los hogares (véase [A41](a41-inflacion.qmd)).
+
+## Conclusiones
+
+**Aspectos positivos.** El modelo es sencillo, permite derivar demandas y cuantificar pérdidas de bienestar con la variación compensatoria.
+
+**Limitaciones.** Supone preferencias estables y racionalidad. La Cobb-Douglas impone proporciones de gasto constantes, y la realidad muestra sustitución diferente según el bien y cambios en las proporciones.
+
+## Ejercicios
+
+1. Con $m=2\,000$, $\alpha=0{,}5$ y $p_x=8$, calcula la demanda de $x$.
+2. Si se aplica un IGV de 18 % al bien $x$ con $p_x=10$ antes de impuestos, ¿cuál es la nueva demanda del hogar del ejercicio anterior?
+3. Explica por qué una transferencia no compensa el efecto sustitución.
+
+## Fuentes de datos
+
+[^1]: Andina, «INEI: inflación en Lima Metropolitana fue de 0,57 % en octubre de 2026». <https://andina.pe/agencia/noticia-inei-inflacion-lima-metropolitana-fue-057-octubre-2026-1098147.aspx>. Datos a noviembre de 2026.

@@ -1,0 +1,8 @@
+_book/
+.quarto/
+/.jupyter_cache/
+*_files/
+.DS_Store
+
+/.quarto/
+**/*.quarto_ipynb

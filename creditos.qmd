@@ -1,0 +1,32 @@
+---
+title: "Edición y licencia"
+---
+
+## Obra original
+
+Esta edición se basa en *Lecciones de economía general e internacional* (Serie *Lecciones de economía*, vol. 1), de **Arturo Lorenzo**, publicada en acceso abierto en <https://librovol1.arturolorenzo.com/> con DOI [10.5281/zenodo.24632732](https://doi.org/10.5281/zenodo.24632732) y licencia CC BY-NC-SA 4.0. Su código fuente está en [github.com/arturo-lorenzo/lecciones-economia](https://github.com/arturo-lorenzo/lecciones-economia).
+
+## Qué es esta obra
+
+Es una **adaptación no oficial** para el Perú. Toma del original el índice, la agrupación en bloques conceptuales y la plantilla de cada tema. El texto de los capítulos redactados es nuevo, con ejemplos y datos peruanos. El autor original no ha revisado ni avalado esta adaptación y no es responsable de sus errores.
+
+## Cómo citar
+
+Marchán Collazos, Á. (2026). *Lecciones de economía general e internacional: edición Perú* [adaptación de A. Lorenzo, 2026, CC BY-NC-SA 4.0]. <https://github.com/AngelR24xlp/lecciones-economia-peru>
+
+## Licencia
+
+Esta obra se publica bajo la licencia [Creative Commons Atribución-NoComercial-CompartirIgual 4.0 Internacional (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.es).
+
+- Puedes compartirla y adaptarla.
+- Debes reconocer la autoría de la obra original y de esta adaptación.
+- No puedes usarla con fines comerciales.
+- Las obras derivadas deben distribuirse con la misma licencia.
+
+## Nota de edición y uso de IA
+
+Los capítulos redactados se elaboraron con apoyo de Claude (Anthropic) a partir de fuentes públicas citadas en cada tema. Las cifras reales deben contrastarse con las fuentes enlazadas antes de usarlas en trabajos académicos o profesionales, porque los datos cambian con las revisiones del INEI, el BCRP y el MEF.
+
+## Erratas
+
+Las erratas y sugerencias pueden plantearse en las [*issues* del repositorio](https://github.com/AngelR24xlp/lecciones-economia-peru/issues).

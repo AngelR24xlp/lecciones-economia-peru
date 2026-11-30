@@ -1,0 +1,25 @@
+---
+title: "B31. El cambio climático y su impacto en la economía"
+---
+
+::: {.callout-warning title="Capítulo en elaboración"}
+Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+:::
+
+## Ejemplo peruano previsto
+
+Fenómeno de El Niño, glaciares y costos económicos de eventos extremos.
+
+## Estructura del tema
+
+Cada tema sigue la plantilla del libro:
+
+1. Introducción.
+2. Sección 1: concepto y teoría.
+3. Sección 2: desarrollo formal o institucional.
+4. Sección 3: evidencia empírica y aplicación al Perú.
+5. Conclusiones: aspectos positivos y limitaciones.
+
+## Referencia al capítulo original
+
+El tema equivalente del libro de Arturo Lorenzo se encuentra en [B31. El cambio climático y su impacto en la economía](https://librovol1.arturolorenzo.com/chapters/b31-ma-bpg.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.

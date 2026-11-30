@@ -1,0 +1,101 @@
+---
+title: "A36. Política monetaria I: diseño e instrumentos"
+---
+
+## Introducción
+
+La **política monetaria** es el conjunto de decisiones con las que el banco central influye en la tasa de interés, el crédito y los precios. En el Perú la ejerce el Banco Central de Reserva del Perú (BCRP), con autonomía reconocida por la Constitución, y su objetivo es preservar la estabilidad monetaria.
+
+El tema responde a tres preguntas. ¿Cómo se diseña el esquema que da credibilidad a la política? ¿Qué instrumentos usa el BCRP? ¿Cómo se juzga si su postura es restrictiva o expansiva?
+
+## 1. Diseño: metas de inflación
+
+### 1.1 El esquema
+
+El BCRP aplica un esquema de **metas de inflación** desde 2002. Sus rasgos son:
+
+- una **meta numérica**: un rango de inflación de 1 % a 3 %;
+- una **tasa de interés de referencia** como instrumento operativo;
+- **expectativas** ancladas por credibilidad y comunicación (programa monetario con fechas anunciadas);
+- un régimen cambiario flexible, con intervención para limitar la volatilidad (véase [B15](b15-regimenes-cambiarios.qmd)).
+
+### 1.2 Reglas frente a discreción
+
+Una regla de política simple, del tipo Taylor, expresa la tasa de interés como función de la inflación y de la brecha del producto:
+
+$$
+i_t = r^* + \pi_t + \phi_\pi\,(\pi_t - \pi^*) + \phi_y\,(Y_t - Y_t^*)
+$$
+
+donde $r^*$ es la tasa real neutral, $\pi^*$ la meta y $\phi_\pi>0$ y $\phi_y>0$ miden la reacción a la inflación y a la brecha. El **principio de Taylor** exige $\phi_\pi>0$: la tasa nominal debe subir más que la inflación para que la tasa real aumente.
+
+## 2. Instrumentos del BCRP
+
+### 2.1 Tasa de referencia y operaciones de mercado
+
+El BCRP fija cada mes la tasa de referencia en el Programa Monetario y la hace efectiva mediante:
+
+- **operaciones repo** y **certificados de depósito del BCRP**, con las que inyecta o retira liquidez en soles;
+- **encajes** que los bancos mantienen en el BCRP;
+- **intervención cambiaria** y **swaps cambiarios**, que afectan a la liquidez en soles y a la volatilidad del tipo de cambio.
+
+### 2.2 Comunicación
+
+El programa monetario se publica con un calendario anunciado y una nota que explica la decisión. Esto ayuda a que la tasa de referencia moldee las expectativas y no solo la tasa de corto plazo.
+
+::: {.callout-note title="Ejemplo para el Perú: la decisión del 12 de noviembre de 2026"}
+El 12 de noviembre de 2026, el BCRP **subió la tasa de referencia de 4,25 % a 4,50 %** (25 puntos básicos).[^1] Argumentó que había choques de oferta, expectativas de inflación a 12 meses de 3,1 %, ligeramente sobre el límite superior del rango meta, y una demanda interna dinámica. Aclaró que el aumento no implicaba necesariamente una serie de alzas y fijó la siguiente sesión para el **10 de diciembre de 2026**.
+
+El episodio ilustra las tres piezas del esquema: meta numérica, instrumento (la tasa) y comunicación.
+:::
+
+## 3. Postura de la política: ¿restrictiva o expansiva?
+
+### 3.1 Tasa real ex ante
+
+La tasa real relevante para las decisiones de gasto resta la inflación **esperada**, no la pasada:
+
+$$
+r^{ex\,ante} = \frac{1+i}{1+\pi^e} - 1
+$$
+
+Una tasa real por encima de la neutral indica postura restrictiva, y por debajo, expansiva.
+
+### 3.2 Aplicación
+
+::: {.callout-tip title="Cálculo: ¿es restrictiva una tasa de 4,50 %?"}
+Con $i=4{,}50\,\%$ y expectativas a 12 meses de $\pi^e=3{,}1\,\%$:
+
+$$
+r^{ex\,ante} = \frac{1{,}045}{1{,}031}-1 \approx 1{,}36\,\%
+$$
+
+El personal técnico del FMI estimó que a fines de febrero de 2026, con una tasa de 4,25 %, la tasa real ex ante era de 2,1 % frente a una neutral de 2 %.[^2] Con los datos de noviembre, la tasa real ex ante estimada con expectativas de 3,1 % (1,36 %) queda **por debajo** de esa neutral, de modo que el alza de 25 puntos básicos no basta por sí sola para volver restrictiva la política. La conclusión es que el alza endurece la política en el margen, y no que la haga restrictiva.
+:::
+
+::: {.callout-tip title="Ejercicio con una regla de Taylor (ilustrativo)"}
+Toma $r^*=2\,\%$, $\pi^*=2\,\%$, $\phi_\pi=0{,}5$ y brecha cero.
+
+- Con la inflación a 12 meses de **5,25 %** (octubre de 2026): $i = 2+5{,}25+0{,}5(3{,}25) = 8{,}88\,\%$.
+- Con expectativas de **3,1 %**: $i = 2+3{,}1+0{,}5(1{,}1) = 5{,}65\,\%$.
+
+Los resultados varían mucho según la inflación que se use. El BCRP no sigue una regla mecánica: distingue choques de oferta transitorios, vigila las expectativas y juzga el riesgo.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** El esquema de metas de inflación ofrece un ancla clara, una regla de comunicación y un instrumento observable. La tasa real ex ante permite evaluar la postura más allá del nivel nominal.
+
+**Limitaciones.** La tasa neutral $r^*$ y la brecha del producto no se observan, y las expectativas medidas por encuestas pueden diferir de las de los hogares. En una economía parcialmente dolarizada, el tipo de cambio añade un canal adicional que complica la política.
+
+## Ejercicios
+
+1. Calcula la tasa real ex ante si $i=4{,}50\,\%$ y $\pi^e=2{,}5\,\%$.
+2. ¿Qué dice el principio de Taylor sobre una subida de 1 punto en la inflación?
+3. Explica por qué el BCRP puede «mirar a través» de un choque de oferta transitorio y cuándo no debería hacerlo.
+
+## Fuentes de datos
+
+[^1]: Andina, «BCR eleva tasa de interés de referencia a 4,50 % por inflación». <https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx>. Datos a noviembre de 2026.
+
+[^2]: FMI, «Perú: declaración final del personal técnico de la misión de consulta del Artículo IV correspondiente a 2026» (25 de marzo de 2026). <https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>.

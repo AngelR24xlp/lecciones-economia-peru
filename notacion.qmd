@@ -1,0 +1,28 @@
+---
+title: "Notación"
+---
+
+Notación usada de forma recurrente en los capítulos redactados.
+
+| Símbolo | Significado |
+|---|---|
+| $Y$ | Producto bruto interno (PBI) real |
+| $C, I, G$ | Consumo privado, inversión y gasto público |
+| $X, M$ | Exportaciones e importaciones de bienes y servicios |
+| $P$, $\pi$ | Nivel de precios y tasa de inflación |
+| $\pi^*$ | Meta de inflación |
+| $i$ | Tasa de interés nominal (tasa de referencia del BCRP) |
+| $r$ | Tasa de interés real |
+| $e$ | Tipo de cambio nominal (soles por dólar) |
+| $d$ | Deuda pública como proporción del PBI |
+| $g$ | Tasa de crecimiento real del PBI |
+| $pb$ | Resultado primario como proporción del PBI |
+| $m$ | Ingreso o presupuesto del consumidor |
+| $p_x, p_y$ | Precios de los bienes $x$ e $y$ |
+| $VAN$, $TIR$ | Valor actual neto y tasa interna de retorno |
+
+**Convenciones.**
+
+- Los porcentajes se escriben con coma decimal en el texto y con punto en las fórmulas y el código.
+- Las cifras en soles se expresan como S/ y las cifras en dólares como US$.
+- Los recuadros «Ejemplo para el Perú» contienen datos reales con fecha y fuente. Los recuadros «Ejercicio» usan datos ilustrativos.

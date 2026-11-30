@@ -1,0 +1,99 @@
+---
+title: "A39. Déficit público, su financiación y sostenibilidad"
+---
+
+## Introducción
+
+El **déficit público** es la diferencia entre los gastos y los ingresos del Estado en un periodo. Se financia con deuda o con otros activos, y su acumulación forma el stock de deuda pública. La sostenibilidad pregunta si esa deuda puede servirse sin ajustes abruptos.
+
+En el Perú, la política fiscal se ordena con **reglas fiscales** que ponen un límite al déficit. El tema responde a tres preguntas: cómo se mide el déficit, cómo evoluciona la deuda y cuánto ajuste exige estabilizarla.
+
+## 1. Conceptos y medición
+
+### 1.1 Déficit global y resultado primario
+
+Sea $G$ el gasto no financiero, $T$ los ingresos y $i\,D$ los intereses de la deuda. Entonces:
+
+- **resultado primario**: $pb = (T - G)/Y$, antes de intereses;
+- **resultado global**: $pb - i\,d$, con $d = D/Y$.
+
+El déficit es el valor negativo del resultado global. Se expresa como porcentaje del PBI para poder compararlo en el tiempo y entre países.
+
+### 1.2 Reglas fiscales
+
+Una regla fiscal limita una variable fiscal (el déficit, la deuda o el gasto) para dar disciplina y credibilidad. Su costo es la rigidez: si el límite es demasiado estricto, obliga a recortar en una recesión.
+
+::: {.callout-note title="Ejemplo para el Perú: cumplimiento de la regla en 2025"}
+El déficit fiscal de 2025 fue de **2,2 % del PBI**, el valor de la meta de la regla fiscal, tras haberse superado el límite en los dos años previos (en 2024 el déficit fue de 3,4 % frente a un límite de 2,8 %).[^1]
+
+El personal técnico del FMI coincidió en la cifra de 2025 y proyectó un déficit de **2 % del PBI en 2026** con las políticas vigentes. Advirtió que, para cumplir la meta de déficit de mediano plazo, haría falta una consolidación de alrededor de **0,9 % del PBI hacia 2028**.[^2]
+:::
+
+## 2. Dinámica de la deuda
+
+### 2.1 La ecuación de la deuda
+
+Con tasa de interés real $r$, crecimiento real $g$ y resultado primario $pb_t$ (positivo es superávit):
+
+$$
+d_{t+1} = \frac{1+r}{1+g}\,d_t - pb_t
+$$
+
+La deuda como proporción del PBI **se estabiliza** ($d_{t+1}=d_t$) cuando:
+
+$$
+pb^* = \frac{r-g}{1+g}\,d
+$$
+
+Si $r>g$, hace falta un superávit primario para estabilizar $d$. Si $r<g$, el crecimiento «licúa» parte de la deuda y se tolera un déficit primario.
+
+### 2.2 Aplicación numérica
+
+::: {.callout-tip title="Cálculo: ¿qué resultado primario estabiliza la deuda?"}
+El FMI indicó que, con las políticas actuales, la deuda pública se estabilizaría en torno a **32 % del PBI**, y proyectó un crecimiento de **2,8 %** para 2026.[^2] Las tasas de interés reales de la tabla son **ilustrativas**:
+
+| $r$ real | $g$ real | $d$ | Superávit primario que estabiliza la deuda |
+|---|---|---|---|
+| 3,0 % | 2,8 % | 32 % | 0,06 % del PBI |
+| 4,0 % | 2,8 % | 32 % | 0,37 % del PBI |
+| 5,0 % | 2,0 % | 32 % | 0,94 % del PBI |
+| 4,0 % | 2,8 % | 40 % | 0,47 % del PBI |
+
+Lectura: con una deuda baja, el margen es amplio, pero se estrecha si sube $r-g$ o si sube $d$. Esa es la razón de fondo para que las reglas fiscales aspiren a mantener la deuda en niveles moderados.
+:::
+
+### 2.3 Sostenibilidad y riesgo
+
+La sostenibilidad depende de variables inciertas: crecimiento, tasa de interés, tipo de cambio (si parte de la deuda está en dólares) y pasivos contingentes. Por eso se evalúan escenarios y no un solo valor.
+
+## 3. Financiación y política
+
+### 3.1 Cómo se financia el déficit
+
+- **Deuda interna** en soles, con bonos soberanos.
+- **Deuda externa**, con bonos globales y préstamos de organismos multilaterales.
+- **Activos del tesoro** (depósitos), que amortiguan el financiamiento.
+
+La composición por monedas importa: la deuda en soles reduce la exposición al tipo de cambio.
+
+### 3.2 Política fiscal en el ciclo
+
+Una regla bien diseñada deja operar los **estabilizadores automáticos** y exige ahorro en las bonanzas. El debate peruano se centra en la distancia entre el déficit observado y el estructural, y en la calidad del gasto.
+
+## Conclusiones
+
+**Aspectos positivos.** La ecuación de la deuda condensa la sostenibilidad en pocas variables medibles. Una regla creíble reduce el riesgo y el costo de financiarse.
+
+**Limitaciones.** Las proyecciones dependen de $r$ y $g$, que son inciertos. El cumplimiento de la regla puede lograrse con recortes de gasto de baja calidad o con medidas transitorias.
+
+## Ejercicios
+
+1. Con $d=32\,\%$, $r=4\,\%$ y $g=2\,\%$, calcula el resultado primario que estabiliza la deuda.
+2. Si $r=g$, ¿qué resultado primario estabiliza la deuda?
+3. Explica por qué el déficit de 3,4 % de 2024 pudo coexistir con un límite de 2,8 %.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Gobierno baja déficit fiscal a 2,2 % del PBI en el 2025». <https://elperuano.pe/noticia/287735-gobierno-baja-deficit-fiscal-a-22-del-pbi-en-el-2025>. Datos a noviembre de 2026.
+
+[^2]: FMI, «Perú: declaración final del personal técnico de la misión de consulta del Artículo IV correspondiente a 2026» (25 de marzo de 2026). <https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>.

@@ -1,0 +1,89 @@
+---
+title: "A20. Regulación"
+---
+
+## Introducción
+
+La **regulación económica** interviene en mercados donde la competencia no funciona bien, en especial en los **monopolios naturales**: actividades donde los costos fijos son tan altos que una sola empresa abastece al mercado a menor costo que varias (redes de agua, electricidad, telecomunicaciones o infraestructura de transporte).
+
+El tema responde a tres preguntas: por qué un monopolio natural necesita regulación, qué reglas de precios existen y cómo se organiza la regulación en el Perú.
+
+## 1. El monopolio natural
+
+### 1.1 Costos y precios
+
+Con costo fijo $F$ y costo marginal constante $c$, el costo medio $CMe = F/Q + c$ **decrece** con la producción, de modo que $CMg < CMe$. Esto produce un dilema:
+
+- **Precio igual al costo marginal** ($P=CMg$): es eficiente, pero la empresa pierde el costo fijo.
+- **Monopolio sin regular** ($IMg=CMg$): produce poco y cobra caro.
+- **Precio igual al costo medio** ($P=CMe$): la empresa cubre costos y el precio es el menor posible sin subsidio.
+
+### 1.2 Ejemplo numérico
+
+::: {.callout-tip title="Ejercicio ilustrativo: una empresa de agua"}
+Demanda $Q = 200 - 40P$ (con $Q$ en millones de m³ y $P$ en soles por m³), costo fijo $F = 120$ millones de soles y costo marginal $c = 1$.
+
+| Regla de precio | $P$ | $Q$ | Beneficio | Excedente del consumidor | Bienestar* |
+|---|---|---|---|---|---|
+| $P=CMg$ (con subsidio de 120) | 1,00 | 160 | −120 | 320 | 200 |
+| $P=CMe$ | 2,00 | 120 | 0 | 180 | 180 |
+| Monopolio sin regular | 3,00 | 80 | 40 | 80 | 120 |
+
+*Bienestar = excedente del consumidor + beneficio.
+
+Con $P=CMe$ se pierden 20 de bienestar respecto al óptimo, y con monopolio sin regular, 80. Regular el precio en el costo medio recupera gran parte de la pérdida sin necesidad de subsidio.
+:::
+
+## 2. Reglas de regulación de precios
+
+### 2.1 Regulación por tasa de retorno y por tope de precios
+
+- **Tasa de retorno**: el precio se fija para que la empresa obtenga un retorno justo sobre su capital. Puede incentivar a invertir de más.
+- **Tope de precios (price cap)**: se limita el aumento del precio medio. La fórmula típica es **IPC − X**:
+
+$$
+P_t = P_{t-1}\,(1 + \pi_t - X)
+$$
+
+donde $\pi_t$ es la inflación y $X$ el factor de productividad. El tope da incentivo a reducir costos, porque la empresa se queda con el ahorro entre revisiones.
+
+::: {.callout-tip title="Cálculo: tarifa con tope de precios"}
+Si la tarifa actual es S/ 2,00 por m³, la inflación es 4 % y $X=1{,}5\,\%$, la tarifa puede subir a:
+
+$$2{,}00 \times (1+0{,}04-0{,}015) = 2{,}05$$
+
+Es decir, 2,5 % más, y no 4 %: el factor $X$ traslada al usuario parte de las ganancias de productividad.
+:::
+
+### 2.2 Problemas
+
+La información de costos la tiene la empresa (asimetría de información). La regulación puede ser capturada por intereses del sector, y un tope demasiado estricto reduce la inversión.
+
+## 3. Regulación en el Perú
+
+### 3.1 Los organismos reguladores
+
+El Perú regula servicios públicos con organismos especializados:
+
+- **OSIPTEL**: telecomunicaciones.
+- **OSITRAN**: infraestructura de transporte de uso público (carreteras concesionadas, puertos, aeropuertos, ferrocarriles).
+- **SUNASS**: servicios de saneamiento (agua y alcantarillado).
+- **OSINERGMIN**: energía (electricidad e hidrocarburos) y minería, en su vertiente de supervisión.
+
+El **INDECOPI** vigila la libre competencia y la competencia desleal.
+
+### 3.2 Un ejemplo: tarifas de agua
+
+La SUNASS fija las tarifas de las empresas de saneamiento a través de **estudios tarifarios** con periodos regulatorios de varios años, en los que se incorporan metas de gestión y un factor de productividad. La lógica es la del tope de precios: una tarifa que cubra costos eficientes y dé incentivos para mejorar.
+
+## Conclusiones
+
+**Aspectos positivos.** La regulación permite abastecer servicios de red a costos bajos sin la pérdida de bienestar del monopolio. El tope de precios incentiva la eficiencia.
+
+**Limitaciones.** El regulador depende de la información de la empresa, se arriesga a la captura y debe equilibrar la tarifa con la inversión necesaria. La calidad del servicio también debe regularse.
+
+## Ejercicios
+
+1. En el ejemplo, ¿cuál es el bienestar si el precio se fija en 2,5?
+2. Con inflación de 3 % y $X=2\,\%$, ¿cuánto sube una tarifa de S/ 5,00?
+3. ¿Por qué un tope de precios incentiva más la reducción de costos que una regulación por tasa de retorno?

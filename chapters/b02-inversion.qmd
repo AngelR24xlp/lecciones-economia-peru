@@ -1,0 +1,74 @@
+---
+title: "B2. Decisiones de inversión"
+---
+
+## Introducción
+
+Una **decisión de inversión** compromete recursos hoy a cambio de flujos futuros. Para decidir si vale la pena, se comparan los flujos con el costo de los fondos mediante criterios como el valor actual neto (VAN) y la tasa interna de retorno (TIR).
+
+El tema responde a tres preguntas: cómo se evalúa un proyecto, cómo se trata el riesgo y cómo difiere la evaluación privada de la pública en el Perú.
+
+## 1. Criterios de evaluación
+
+### 1.1 Valor actual neto
+
+El VAN descuenta los flujos de caja $F_t$ a una tasa $r$:
+
+$$
+VAN = \sum_{t=0}^{T} \frac{F_t}{(1+r)^t}
+$$
+
+La regla es **invertir si VAN > 0**. La TIR es la tasa que hace nulo el VAN; el proyecto es aceptable si la TIR supera la tasa de descuento $r$.
+
+### 1.2 Otros indicadores
+
+- **Período de recuperación** (payback): años para recuperar la inversión; ignora el valor del dinero en el tiempo y lo que ocurre después.
+- **Índice de rentabilidad**: $1 + VAN/I_0$.
+
+## 2. Aplicación: un proyecto agroexportador
+
+::: {.callout-tip title="Ejercicio ilustrativo: una planta de empaque de frutas"}
+Una empresa evalúa una inversión inicial de **S/ 100 000** (en miles de soles) que genera **S/ 30 000** de flujo anual durante 6 años. Datos hipotéticos.
+
+- **VAN al 8 %**: S/ 38 686.
+- **VAN al 12 %**: S/ 23 342.
+- **TIR**: ≈ **19,9 %**.
+- **Payback**: $100\,000/30\,000 \approx 3{,}3$ años.
+- **Índice de rentabilidad al 8 %**: $1 + 38\,686/100\,000 = 1{,}39$.
+
+Como el VAN es positivo y la TIR supera las tasas de descuento, el proyecto es aceptable.
+:::
+
+### 2.1 Sensibilidad
+
+El resultado depende de los supuestos.
+
+| Flujo anual | VAN al 8 % | VAN al 12 % | VAN al 15 % |
+|---|---|---|---|
+| 30 000 | 38 686 | 23 342 | 13 534 |
+| 27 000 | 24 818 | 11 008 | 2 181 |
+| 24 000 | 10 949 | −1 326 | −9 172 |
+
+Una caída de 20 % en los flujos vuelve negativo el VAN a una tasa de 12 %. Este análisis es relevante en la agroexportación, donde el clima, el tipo de cambio y los precios internacionales mueven los flujos.
+
+## 3. Riesgo y evaluación pública
+
+### 3.1 Tasa de descuento y riesgo
+
+La tasa de descuento privada refleja el **costo del capital** (promedio ponderado del costo de la deuda y del capital propio) más el riesgo del proyecto. A mayor riesgo, mayor tasa y menor VAN.
+
+### 3.2 Inversión pública en el Perú
+
+La inversión pública se evalúa con el sistema **Invierte.pe**, que reemplazó al SNIP en 2017. Sus proyectos se evalúan con precios sociales y una **tasa social de descuento** que fija el MEF, para reflejar el costo de oportunidad de los recursos de la sociedad y no solo el del inversionista. El criterio es el mismo (VAN social positivo), pero los flujos incluyen beneficios y costos para la sociedad, como el ahorro de tiempo o la reducción de enfermedades.
+
+## Conclusiones
+
+**Aspectos positivos.** El VAN respeta el valor del dinero en el tiempo y se alinea con el objetivo de crear valor. La sensibilidad muestra la robustez del resultado.
+
+**Limitaciones.** Depende de proyecciones inciertas y de la tasa de descuento elegida. La TIR puede dar resultados múltiples con flujos no convencionales y no sirve para comparar proyectos de distinto tamaño.
+
+## Ejercicios
+
+1. Calcula el VAN al 10 % de una inversión de 50 con flujos de 20 durante 3 años.
+2. ¿Qué pasa con la TIR si el flujo anual cae a 24 000 en el ejemplo?
+3. Explica por qué un proyecto social puede ser rentable aunque su VAN privado sea negativo.
