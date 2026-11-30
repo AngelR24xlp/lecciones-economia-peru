@@ -3,10 +3,10 @@ title: "B42. Política de cooperación de la Unión Europea"
 ---
 
 ::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+ Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
 :::
 
-## Ejemplo peruano previsto
+## Ejemplo
 
 Programas de cooperación de la UE en el Perú.
 
@@ -20,6 +20,3 @@ Cada tema sigue la plantilla del libro:
 4. Sección 3: evidencia empírica y aplicación al Perú.
 5. Conclusiones: aspectos positivos y limitaciones.
 
-## Referencia al capítulo original
-
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [B42. Política de cooperación de la Unión Europea](https://librovol1.arturolorenzo.com/chapters/b42-cooperacion-ue.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
