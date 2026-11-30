@@ -2,24 +2,83 @@
 title: "A34. Teorías de demanda de inversión"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+La **inversión** es el componente más volátil del gasto y determina el capital futuro. Las teorías de la inversión explican cuánto invierten las empresas a partir del producto, del costo del capital y del valor de mercado.
+
+El tema responde a tres preguntas: cuál es el nivel deseado de capital, cómo se llega a él con costos de ajuste y qué determina la inversión privada en el Perú.
+
+## 1. Costo de uso del capital
+
+### 1.1 El capital deseado
+
+Una empresa compra una unidad adicional de capital mientras su producto marginal supere el **costo de uso**:
+
+$$
+c = p_K\,(r+\delta)
+$$
+
+donde $p_K$ es el precio del bien de capital, $r$ la tasa de interés y $\delta$ la depreciación. Cuando sube $r$ o $\delta$, el capital deseado baja.
+
+::: {.callout-tip title="Cálculo (cifras ilustrativas)"}
+Una máquina cuesta S/ 1 000 000, con $r=8\,\%$ y $\delta=5\,\%$:
+
+$$c = 1\,000\,000\times(0{,}08+0{,}05)=130\,000 \text{ al año}$$
+
+Si la máquina genera un producto marginal de S/ 150 000, conviene comprarla. Si la tasa sube a 12 %, el costo de uso es 170 000 y ya no conviene.
 :::
 
-## Ejemplo peruano previsto
+## 2. Acelerador y q de Tobin
 
-Inversión privada minera y cartera de proyectos; q de Tobin y tasa de interés.
+### 2.1 El acelerador
 
-## Estructura del tema
+La inversión neta responde a los cambios del producto: $I_t = v\,(Y_t - Y_{t-1})$. Explica por qué la inversión es más volátil que el producto.
 
-Cada tema sigue la plantilla del libro:
+### 2.2 q de Tobin
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+La **q** compara el valor de mercado del capital con su costo de reposición:
 
-## Referencia al capítulo original
+$$
+q = \frac{V}{p_K K}
+$$
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A34. Teorías de demanda de inversión](https://librovol1.arturolorenzo.com/chapters/a34-demanda-inversion.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+Si $q>1$, a la empresa le conviene ampliar el capital. Con costos de ajuste, la inversión depende de $q$: $I/K = (q-1)/\phi$.
+
+::: {.callout-tip title="Cálculo (cifras ilustrativas)"}
+Una empresa tiene un valor de mercado de S/ 120 millones y un capital repuesto en S/ 100 millones, de modo que $q=1{,}2$. Con $\phi=10$, invierte $I/K = 0{,}2/10 = 2\,\%$ de su capital.
+:::
+
+## 3. Inversión en el Perú
+
+### 3.1 Determinantes
+
+La inversión privada depende de:
+
+- los **precios de los metales**, que alteran la rentabilidad de los proyectos mineros;
+- el **costo del financiamiento** y las expectativas de la demanda;
+- la **incertidumbre** política e institucional, que retrasa decisiones irreversibles;
+- los **plazos de maduración** de proyectos grandes y el acceso a permisos.
+
+### 3.2 Inversión pública
+
+La inversión pública sigue un ciclo de ejecución del presupuesto y puede cambiar mucho entre trimestres.
+
+::: {.callout-note title="Ejemplo para el Perú: construcción a fines de 2025"}
+En diciembre de 2025, el sector construcción creció **12,01 %** interanual, impulsado por el consumo interno de cemento (+18,05 %) y el avance físico de obras públicas (+7,02 %).[^1] Es un indicador adelantado de la inversión: el cemento refleja la obra privada y pública, y el avance de obras públicas refleja el gasto del Estado.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** Las teorías ofrecen reglas claras: comparar el producto marginal con el costo de uso, o $q$ con 1. Explican la volatilidad de la inversión.
+
+**Limitaciones.** La $q$ es difícil de medir y la irreversibilidad de la inversión introduce un valor de esperar que los modelos simples ignoran.
+
+## Ejercicios
+
+1. Calcula el costo de uso de una máquina de S/ 500 000 con $r=10\,\%$ y $\delta=8\,\%$.
+2. Si $q=0{,}9$, ¿qué predice la teoría?
+3. Explica por qué la incertidumbre reduce la inversión cuando es irreversible.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Economía peruana registró un crecimiento de 3,44 % anual al cierre del 2025». <https://elperuano.pe/noticia/289262-economia-peruana-registro-un-crecimiento-de-344-anual-al-cierre-del-2025>. Datos a noviembre de 2026.

@@ -2,24 +2,78 @@
 title: "A44. Crecimiento económico endógeno"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+Los modelos de **crecimiento endógeno** explican el crecimiento de largo plazo desde dentro del modelo: la acumulación de capital humano y físico, la innovación y las externalidades. A diferencia de Solow, las políticas pueden cambiar la **tasa** de crecimiento, no solo el nivel.
+
+El tema responde a tres preguntas: cuándo desaparecen los rendimientos decrecientes, qué papel tienen el capital humano y la innovación y qué políticas se derivan para el Perú.
+
+## 1. El modelo AK
+
+### 1.1 Rendimientos constantes del capital
+
+Con una función de producción $Y=AK$, el producto por trabajador es lineal en el capital. La acumulación es:
+
+$$
+\dot k = s\,A\,k - (n+\delta)\,k
+$$
+
+y el crecimiento per cápita es constante:
+
+$$
+g = s\,A - \delta - n
+$$
+
+::: {.callout-tip title="Cálculo (parámetros ilustrativos)"}
+Con $A=0{,}4$, $\delta=0{,}05$ y $n=0{,}01$:
+
+- Con $s=0{,}20$: $g=0{,}08-0{,}06=2\,\%$.
+- Con $s=0{,}25$: $g=0{,}10-0{,}06=4\,\%$.
+
+En el modelo AK, un aumento del ahorro de 5 puntos **duplica** la tasa de crecimiento, a diferencia de Solow, donde solo mueve el nivel.
 :::
 
-## Ejemplo peruano previsto
+## 2. Capital humano e innovación
 
-Capital humano, innovación y productividad total de factores en el Perú.
+### 2.1 Capital humano
 
-## Estructura del tema
+En Lucas, el capital humano se acumula con educación y tiene externalidades. Los **retornos a la educación** se miden con la ecuación de Mincer:
 
-Cada tema sigue la plantilla del libro:
+$$
+\ln w = a + \rho\,S + \beta_1 X + \beta_2 X^2
+$$
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+donde $S$ son los años de escolaridad y $\rho$ el retorno de un año adicional. La ENAHO del INEI permite estimarla para el Perú.
 
-## Referencia al capítulo original
+### 2.2 Innovación (Romer, Aghion-Howitt)
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A44. Crecimiento económico endógeno](https://librovol1.arturolorenzo.com/chapters/a44-crecimiento-ii.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+La innovación genera ideas, que son **no rivales**: su uso por una empresa no impide su uso por otra. Eso produce rendimientos crecientes a escala. Las empresas invierten en I+D si obtienen rentas temporales de monopolio (patentes).
+
+## 3. Políticas para el Perú
+
+Los modelos endógenos sugieren que importa:
+
+- **Educación y salud**: elevan el capital humano y su calidad.
+- **Infraestructura**: eleva la productividad del capital privado.
+- **Investigación y desarrollo**: el Perú invierte poco en I+D en relación con su PBI.
+- **Instituciones y apertura**: facilitan la difusión de tecnología desde el exterior.
+
+::: {.callout-tip title="Ejercicio ilustrativo: educación y salarios"}
+Con un retorno de la educación de $\rho=8\,\%$ por año de escolaridad, un trabajador con 2 años más de estudios gana alrededor de:
+
+$$e^{0{,}08\times2}-1\approx 17{,}3\,\%$$
+
+más de salario, con todo lo demás igual. El retorno real depende del nivel y de la calidad de la educación.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** Los modelos endógenos dan un papel a la política en el crecimiento y destacan el capital humano y la innovación.
+
+**Limitaciones.** El supuesto de rendimientos constantes del capital es discutible, y es difícil probar empíricamente cuáles son las externalidades relevantes.
+
+## Ejercicios
+
+1. Con $A=0{,}5$, $s=0{,}2$, $\delta=0{,}05$ y $n=0{,}01$, calcula $g$.
+2. ¿Por qué las ideas son no rivales y qué implica eso para el crecimiento?
+3. ¿Qué retorno a la educación implica un salario 10 % mayor por cada año adicional?

@@ -2,24 +2,81 @@
 title: "A40. Interrelación de políticas macroeconómicas"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+La política monetaria y la fiscal actúan sobre la misma economía, y sus efectos se combinan. La combinación de ambas se llama ***policy mix***. Una mala coordinación puede neutralizar una política con la otra o generar inestabilidad.
+
+El tema responde a tres preguntas: cómo interactúan las dos políticas en el modelo IS-LM, qué combinaciones existen y qué muestra la combinación vigente en el Perú.
+
+## 1. El modelo IS-LM
+
+### 1.1 Equilibrio
+
+Con multiplicador $k$, sensibilidad de la inversión a la tasa $b$, demanda de dinero $M/P = \kappa Y - h\,i$:
+
+$$
+\text{IS: } Y = k\,(A - b\,i), \qquad \text{LM: } \frac{M}{P} = \kappa\,Y - h\,i
+$$
+
+con $A = C_0 + I_0 + G$ el gasto autónomo.
+
+### 1.2 Resultados numéricos
+
+::: {.callout-tip title="Ejercicio ilustrativo (todo en cifras hipotéticas)"}
+Parámetros: $k=2{,}27$, $b=20$, $\kappa=0{,}5$, $h=25$. Situación inicial: $A=442$ y $M/P=287{,}5$, con equilibrio en $Y=800$ e $i=4{,}5\,\%$.
+
+| Escenario | $Y$ | $i$ (%) |
+|---|---|---|
+| Base | 800,0 | 4,50 |
+| Gasto +20 | 823,8 | 4,98 |
+| Dinero +20 | 819,0 | 4,08 |
+| Gasto +20 y dinero +20 | 842,9 | 4,56 |
+| Gasto −20 | 776,2 | 4,02 |
+| Gasto −20 y dinero +20 | 795,2 | 3,60 |
+
+- La política fiscal expansiva sube $Y$ pero también la tasa, y expulsa inversión.
+- La monetaria expansiva sube $Y$ y baja la tasa.
+- Con **expansión conjunta**, el producto sube más y la tasa casi no cambia.
+- Con **ajuste fiscal y expansión monetaria**, el producto casi se mantiene (795 frente a 800) y la tasa baja a 3,60 %: la política monetaria compensa gran parte de la consolidación.
 :::
 
-## Ejemplo peruano previsto
+## 2. Combinaciones de políticas
 
-Policy mix monetario-fiscal en 2026: tasa de referencia y regla fiscal.
+| Fiscal | Monetaria | Efecto sobre $Y$ | Efecto sobre $i$ |
+|---|---|---|---|
+| Expansiva | Expansiva | Sube mucho | Indefinido |
+| Expansiva | Restrictiva | Indefinido | Sube mucho |
+| Restrictiva | Expansiva | Indefinido | Baja mucho |
+| Restrictiva | Restrictiva | Baja mucho | Indefinido |
 
-## Estructura del tema
+En una economía abierta con tipo de cambio flexible, la monetaria es más eficaz (véase [A32](a32-precios-output.qmd)).
 
-Cada tema sigue la plantilla del libro:
+## 3. El policy mix en el Perú en 2026
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+::: {.callout-note title="Ejemplo para el Perú: la combinación de noviembre de 2026"}
+El personal técnico del FMI proyectó un déficit fiscal de **2 % del PBI en 2026** y la necesidad de una consolidación de alrededor de **0,9 % del PBI hacia 2028**.[^1] Por su parte, el BCRP subió su tasa de referencia a **4,50 %** el 12 de noviembre de 2026 por choques de oferta y expectativas por encima del rango meta.[^2]
 
-## Referencia al capítulo original
+La combinación es de una **fiscal gradualmente restrictiva** con una **monetaria que endurece en el margen**. Según el modelo, ambas empujan la demanda a la baja: la combinación frena la inflación, pero con un costo de producto si los choques de oferta persisten. Una fiscal más ordenada puede dar espacio a una tasa menor en el futuro, como muestra la fila «Gasto −20 y dinero +20».
+:::
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A40. Interrelación de políticas macroeconómicas](https://librovol1.arturolorenzo.com/chapters/a40-interrelacion.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+### 3.1 Dominancia fiscal
+
+Si el déficit y la deuda son tan altos que el banco central debe monetizarlos, la política fiscal domina a la monetaria y se pierde el control de la inflación. La independencia del banco central y la regla fiscal buscan evitarlo.
+
+## Conclusiones
+
+**Aspectos positivos.** El modelo IS-LM muestra de forma clara cómo se combinan las políticas, y el *policy mix* permite elegir entre producto y tasa de interés.
+
+**Limitaciones.** El modelo es estático, con precios fijos. Ignora los rezagos, las expectativas y el tipo de cambio, que son centrales en la práctica.
+
+## Ejercicios
+
+1. En el ejemplo, ¿qué combinación logra aumentar $Y$ sin subir la tasa?
+2. ¿Por qué un ajuste fiscal puede compensarse con una política monetaria más laxa?
+3. Explica la dominancia fiscal.
+
+## Fuentes de datos
+
+[^1]: FMI, «Perú: declaración final del personal técnico de la misión de consulta del Artículo IV correspondiente a 2026». <https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>. Datos a noviembre de 2026.
+
+[^2]: Andina, «BCR eleva tasa de interés de referencia a 4,50 % por inflación». <https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx>.

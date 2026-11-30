@@ -2,24 +2,70 @@
 title: "A35. Teorías de la demanda de dinero"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+La **demanda de dinero** explica cuánta liquidez quieren mantener los agentes. De ella depende el equilibrio del mercado monetario y la relación entre dinero, precios y tasa de interés. En el Perú, la presencia del dólar y de los pagos digitales añade matices.
+
+El tema responde a tres preguntas: qué motivos hay para tener dinero, cómo depende de la tasa de interés y qué cambia con la dolarización y los pagos digitales.
+
+## 1. Teoría cuantitativa y velocidad
+
+### 1.1 La ecuación cuantitativa
+
+$$
+M\,V = P\,Y
+$$
+
+donde $V$ es la velocidad de circulación. Si $V$ y $Y$ son estables, la inflación sigue al crecimiento del dinero. En una economía con innovación financiera, $V$ cambia y la relación se debilita.
+
+::: {.callout-tip title="Cálculo (cifras ilustrativas)"}
+Con $M=50$, $V=4$ y $P=1$, el producto real es $Y = MV/P = 200$. Si $V$ sube a 5 porque se generalizan los pagos digitales, la misma cantidad de dinero sostiene $Y=250$ o un nivel de precios más alto.
 :::
 
-## Ejemplo peruano previsto
+## 2. Motivos y tasa de interés
 
-Dolarización parcial y demanda de dinero en soles; billeteras digitales.
+### 2.1 Transacciones, precaución y especulación
 
-## Estructura del tema
+Keynes distingue los motivos de transacciones, precaución y especulación. La demanda de dinero real depende del ingreso y de la tasa de interés:
 
-Cada tema sigue la plantilla del libro:
+$$
+\frac{M^d}{P} = L(Y, i), \qquad L_Y>0,\; L_i<0
+$$
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+### 2.2 El modelo de Baumol-Tobin
 
-## Referencia al capítulo original
+El hogar reparte su gasto anual $Y$ entre dinero y un activo que rinde $i$, con un costo fijo $b$ por cada retiro. El saldo medio óptimo es:
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A35. Teorías de la demanda de dinero](https://librovol1.arturolorenzo.com/chapters/a35-demanda-dinero.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+$$
+M^* = \sqrt{\frac{2\,b\,Y}{i}}
+$$
+
+::: {.callout-tip title="Cálculo (cifras ilustrativas)"}
+Un hogar gasta S/ 24 000 al año, cada operación cuesta S/ 5 y la tasa de interés es 3 %:
+
+$$M^* = \sqrt{\frac{2\times5\times24\,000}{0{,}03}} \approx 2\,828$$
+
+Si la tasa sube a 6 %, $M^* = 2\,000$. Una tasa mayor reduce la demanda de dinero, y una caída del costo de operar (por ejemplo, con pagos digitales) también.
+:::
+
+## 3. El caso peruano
+
+### 3.1 Dolarización y sustitución de monedas
+
+Parte del ahorro y del crédito peruano se mantiene en dólares. Los hogares y las empresas mantienen saldos en dos monedas, y la demanda de dinero en soles depende de la tasa de interés en soles frente a la de dólares y de la depreciación esperada. Por eso, la desdolarización de los depósitos y del crédito refuerza la política monetaria en soles.
+
+### 3.2 Pagos digitales
+
+Las billeteras digitales (como Yape o Plin) reducen el costo $b$ de mover dinero y la necesidad de efectivo. En Baumol-Tobin, una caída de $b$ baja la demanda de efectivo, aunque aumente la de dinero en cuentas.
+
+## Conclusiones
+
+**Aspectos positivos.** Las teorías explican por qué la demanda de dinero baja cuando sube la tasa, y por qué la tecnología de pagos cambia la velocidad.
+
+**Limitaciones.** Los bancos centrales modernos fijan la tasa y no la cantidad de dinero, de modo que la demanda de dinero es menos central que antes. Y la estabilidad de la demanda se ha debilitado con la innovación financiera.
+
+## Ejercicios
+
+1. Calcula $M^*$ con $Y=36\,000$, $b=4$ e $i=4\,\%$.
+2. ¿Qué pasa con $M^*$ si el costo de operar baja a la mitad?
+3. Explica por qué la dolarización complica la demanda de dinero en soles.

@@ -2,24 +2,84 @@
 title: "A43. Crecimiento económico exógeno"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+El modelo de **Solow** explica el crecimiento con acumulación de capital, crecimiento de la población y progreso técnico exógeno. Permite calcular el nivel de producto de largo plazo, la velocidad de convergencia y la contribución de cada factor.
+
+El tema responde a tres preguntas: hacia dónde converge una economía, qué papel tiene el ahorro y cuánto del crecimiento se debe al capital, al trabajo y a la productividad.
+
+## 1. El modelo de Solow
+
+### 1.1 Estructura
+
+Con función de producción por trabajador efectivo $y=k^{\alpha}$, tasa de ahorro $s$, crecimiento de la población $n$, progreso técnico $g$ y depreciación $\delta$:
+
+$$
+\dot k = s\,k^{\alpha} - (n+g+\delta)\,k
+$$
+
+En el **estado estacionario** $\dot k=0$:
+
+$$
+k^* = \left(\frac{s}{n+g+\delta}\right)^{\frac{1}{1-\alpha}}, \qquad y^*=(k^*)^{\alpha}
+$$
+
+### 1.2 Cálculo
+
+::: {.callout-tip title="Cálculo (parámetros ilustrativos)"}
+Con $\alpha=0{,}4$, $s=0{,}20$, $n=0{,}01$, $g=0{,}02$ y $\delta=0{,}05$:
+
+- $k^* = (0{,}20/0{,}08)^{1/0{,}6}\approx 4{,}61$ y $y^*\approx1{,}84$.
+- **Velocidad de convergencia**: $(1-\alpha)(n+g+\delta)=0{,}048$ por año. Se cierra la mitad de la distancia al estado estacionario en $\ln 2/0{,}048\approx14{,}4$ años.
+- **Consumo por trabajador efectivo**: $c^*=(1-s)\,y^*\approx1{,}47$.
 :::
 
-## Ejemplo peruano previsto
+## 2. Ahorro y regla de oro
 
-Contabilidad del crecimiento y convergencia del Perú (modelo de Solow).
+### 2.1 Efecto de un mayor ahorro
 
-## Estructura del tema
+Un aumento del ahorro eleva el nivel de producto de largo plazo, pero no la tasa de crecimiento de largo plazo.
 
-Cada tema sigue la plantilla del libro:
+| Tasa de ahorro | $k^*$ | $y^*$ | $y^*$ frente a $s=0{,}20$ |
+|---|---|---|---|
+| 0,20 | 4,61 | 1,84 | — |
+| 0,25 | 6,68 | 2,14 | +16,0 % |
+| 0,30 | 9,05 | 2,41 | +31,0 % |
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+### 2.2 Regla de oro
 
-## Referencia al capítulo original
+El consumo en el estado estacionario se maximiza con $s=\alpha$ (aquí, 0,40). Con $s=0{,}25$ el consumo por trabajador efectivo ya sube a 1,60 desde 1,47. Ahorrar más allá de la regla de oro reduce el consumo.
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A43. Crecimiento económico exógeno](https://librovol1.arturolorenzo.com/chapters/a43-crecimiento-i.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+## 3. Contabilidad del crecimiento
+
+### 3.1 La descomposición
+
+$$
+g_Y = \alpha\,g_K + (1-\alpha)\,g_L + g_A
+$$
+
+El término $g_A$ es el **residuo de Solow**, o crecimiento de la productividad total de los factores (PTF).
+
+::: {.callout-note title="Ejemplo para el Perú: PBI de 2025 y su descomposición (parcialmente ilustrativa)"}
+El PBI creció **3,44 % en 2025**.[^1] Si suponemos, de forma **ilustrativa**, que el capital creció 4 % y el empleo 1,5 %:
+
+$$g_A = 3{,}44 - 0{,}4\times4 - 0{,}6\times1{,}5 = 0{,}94\,\%$$
+
+El capital explica 1,6 puntos, el trabajo 0,9 puntos y la productividad 0,94 puntos. Para una descomposición real hacen falta series de capital y de empleo medidas con consistencia.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** El modelo es simple y da predicciones cuantitativas: convergencia, efectos del ahorro y descomposición del crecimiento.
+
+**Limitaciones.** El progreso técnico es exógeno, y el modelo no explica de dónde viene el crecimiento de largo plazo. Eso motiva los modelos endógenos (véase [A44](a44-crecimiento-ii.qmd)).
+
+## Ejercicios
+
+1. Calcula $k^*$ con $s=0{,}15$, $\alpha=0{,}35$, $n=0{,}01$, $g=0{,}02$ y $\delta=0{,}05$.
+2. ¿Qué pasa con el crecimiento de largo plazo si el ahorro sube?
+3. Con $g_Y=3\,\%$, $g_K=3\,\%$, $g_L=1\,\%$ y $\alpha=0{,}4$, calcula $g_A$.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Economía peruana registró un crecimiento de 3,44 % anual al cierre del 2025». <https://elperuano.pe/noticia/289262-economia-peruana-registro-un-crecimiento-de-344-anual-al-cierre-del-2025>. Datos a noviembre de 2026.

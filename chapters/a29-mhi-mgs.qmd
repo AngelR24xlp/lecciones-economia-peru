@@ -2,24 +2,83 @@
 title: "A29. Modelos de horizonte infinito y generaciones solapadas"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+Los modelos de **horizonte infinito** (Ramsey) y de **generaciones solapadas** (Samuelson-Diamond) analizan cómo los hogares reparten su consumo a lo largo del tiempo y cómo eso determina el ahorro, el capital y el bienestar. Sirven para estudiar la política de pensiones, la deuda pública y la acumulación de capital.
+
+El tema responde a tres preguntas: cómo elige un hogar que vive muchos periodos, qué cambia cuando las generaciones se suceden y qué enseñan estos modelos sobre un sistema de pensiones como el peruano.
+
+## 1. Horizonte infinito: la ecuación de Euler
+
+### 1.1 El problema
+
+Un hogar maximiza la utilidad descontada de su consumo, con factor de descuento $\beta$ y utilidad de elasticidad de sustitución intertemporal constante:
+
+$$
+\max \sum_{t=0}^{\infty}\beta^t\,\frac{c_t^{1-\sigma}}{1-\sigma} \quad \text{s.a.} \quad a_{t+1} = (1+r)\,a_t + y_t - c_t
+$$
+
+La condición de primer orden es la **ecuación de Euler**:
+
+$$
+\frac{c_{t+1}}{c_t} = \left[\beta\,(1+r)\right]^{1/\sigma}
+$$
+
+El consumo crece si $\beta(1+r)>1$: cuanto más paciente es el hogar o mayor es la tasa de interés, más se pospone el consumo.
+
+::: {.callout-tip title="Cálculo (parámetros ilustrativos)"}
+Con $\beta=0{,}97$, $r=4\,\%$ y $\sigma=2$:
+
+$$\frac{c_{t+1}}{c_t} = (0{,}97\times1{,}04)^{1/2} \approx 1{,}0044$$
+
+El consumo crece 0,44 % al año. Con $\sigma$ mayor, el hogar tolera menos las variaciones y suaviza más su consumo.
 :::
 
-## Ejemplo peruano previsto
+## 2. Generaciones solapadas
 
-Ahorro previsional: el sistema de AFP y la ONP como generaciones solapadas.
+### 2.1 La estructura
 
-## Estructura del tema
+En el modelo de **generaciones solapadas** cada persona vive dos periodos: trabaja y ahorra cuando es joven, y consume sus ahorros cuando es mayor. Conviven siempre dos generaciones. El ahorro de los jóvenes financia el capital de la economía.
 
-Cada tema sigue la plantilla del libro:
+### 2.2 Pensiones de reparto frente a capitalización
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+- **Reparto**: los aportes de los trabajadores actuales pagan las pensiones de los jubilados. El rendimiento implícito es la tasa de crecimiento de la masa salarial, $n+g$.
+- **Capitalización**: cada trabajador acumula sus aportes en una cuenta individual. El rendimiento es la tasa de interés $r$.
 
-## Referencia al capítulo original
+Si $r > n+g$, la capitalización rinde más. Si $r < n+g$, el reparto es más favorable. En un modelo de generaciones solapadas, el equilibrio puede ser **dinámicamente ineficiente** (con exceso de capital), y en ese caso un sistema de reparto mejora el bienestar.
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A29. Modelos de horizonte infinito y generaciones solapadas](https://librovol1.arturolorenzo.com/chapters/a29-mhi-mgs.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+::: {.callout-note title="Ejemplo para el Perú: ONP y AFP"}
+El Perú tiene dos sistemas: el **Sistema Nacional de Pensiones (ONP)**, de reparto, y el **Sistema Privado de Pensiones (AFP)**, de capitalización individual. El aporte obligatorio de un afiliado a una AFP es de 10 % de su remuneración, a lo que se suman comisión y seguro.
+
+Un trabajador con remuneración de **S/ 3 000** aporta **S/ 300 al mes** ($10\,\%$). Con aportes constantes durante 35 años (126 000 soles aportados) y un rendimiento real anual ilustrativo, el fondo acumulado es:
+
+| Rendimiento real | Fondo acumulado (S/) |
+|---|---|
+| 2 % | 181 624 |
+| 3 % | 220 640 |
+| 4 % | 269 975 |
+
+La diferencia entre 2 % y 4 % supera los S/ 88 000, solo por el rendimiento. Es un ejemplo ilustrativo (sin comisiones ni cambios de salario), que muestra por qué la capitalización depende de $r$ y el reparto, de la demografía y el empleo formal.
+:::
+
+## 3. Aplicaciones
+
+### 3.1 Deuda pública y equivalencia ricardiana
+
+En el modelo de horizonte infinito con herencias, un déficit hoy implica impuestos mañana, y los hogares ahorran para pagarlos. Con generaciones solapadas sin herencias, la deuda desplaza capital, porque transfiere carga a generaciones futuras. Este debate conecta con [A39](a39-deficit.qmd).
+
+### 3.2 Demografía
+
+El envejecimiento reduce $n$, y el reparto rinde menos. Una alta informalidad limita la masa salarial que aporta, por lo que ambos sistemas enfrentan el reto de la cobertura.
+
+## Conclusiones
+
+**Aspectos positivos.** Los modelos explican de forma simple el ahorro y permiten comparar sistemas de pensiones y efectos de la deuda.
+
+**Limitaciones.** Los hogares reales enfrentan restricciones de liquidez, incertidumbre y miopía. Los modelos omiten la informalidad, central en el Perú.
+
+## Ejercicios
+
+1. Con $\beta=0{,}95$, $r=3\,\%$ y $\sigma=1{,}5$, calcula el crecimiento del consumo.
+2. ¿Cuándo es preferible un sistema de reparto a uno de capitalización?
+3. Explica por qué la informalidad reduce la cobertura de ambos sistemas.

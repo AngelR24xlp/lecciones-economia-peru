@@ -2,24 +2,80 @@
 title: "A45. Evidencia empírica sobre el crecimiento"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+La evidencia empírica contrasta las predicciones de los modelos de crecimiento con datos de muchos países. Su pregunta central es si los países pobres **convergen** a los ricos y qué variables explican las diferencias de crecimiento.
+
+El tema responde a tres preguntas: cómo se mide la convergencia, qué factores explican el crecimiento en las regresiones entre países y qué se puede decir del Perú.
+
+## 1. Convergencia
+
+### 1.1 Convergencia beta
+
+La regresión estándar relaciona el crecimiento con el nivel inicial de renta:
+
+$$
+\frac{1}{T}\ln\!\left(\frac{y_{i,T}}{y_{i,0}}\right) = a - \beta\,\ln y_{i,0} + \varepsilon_i
+$$
+
+Si $\beta>0$ hay **convergencia absoluta**: los países pobres crecen más rápido. Si el resultado solo aparece al controlar por determinantes (ahorro, educación, instituciones), hay **convergencia condicional**.
+
+### 1.2 Velocidad
+
+El tiempo para cerrar la mitad de la brecha es $\ln 2/\beta$.
+
+::: {.callout-tip title="Cálculo (valores ilustrativos)"}
+Con $\beta=2\,\%$ anual, la mitad de la brecha se cierra en $0{,}693/0{,}02\approx34{,}7$ años. Con $\beta=3\,\%$, en 23,1 años. Una velocidad de «2 % al año» suele citarse en la literatura de convergencia condicional, aunque las estimaciones varían según la muestra y el método.
 :::
 
-## Ejemplo peruano previsto
+### 1.3 Convergencia sigma
 
-Regresiones de crecimiento entre países y la posición del Perú en América Latina.
+La **convergencia sigma** mira si la dispersión de las rentas entre países disminuye con el tiempo. La convergencia beta es necesaria pero no suficiente para la sigma.
 
-## Estructura del tema
+## 2. Determinantes del crecimiento
 
-Cada tema sigue la plantilla del libro:
+Las regresiones entre países destacan:
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+- **Inversión y capital humano**: educación y salud.
+- **Instituciones**: derechos de propiedad, calidad del Estado y estabilidad política.
+- **Apertura comercial y financiera**.
+- **Estabilidad macroeconómica**: inflación baja y finanzas públicas sostenibles.
+- **Geografía y recursos naturales**.
 
-## Referencia al capítulo original
+### 2.1 Problemas de identificación
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A45. Evidencia empírica sobre el crecimiento](https://librovol1.arturolorenzo.com/chapters/a45-crecimiento-empirica.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+Hay endogeneidad (el crecimiento también afecta a las instituciones), pocas observaciones frente a las variables candidatas y sensibilidad a la muestra. Por eso se usan variables instrumentales y análisis de robustez.
+
+## 3. El Perú en la evidencia
+
+### 3.1 Qué mirar
+
+Para ubicar al Perú se comparan su renta per cápita, su crecimiento y sus determinantes con los de América Latina y otros países. Tres preguntas ordenan el análisis:
+
+1. ¿Crece más que la mediana de la región en el largo plazo?
+2. ¿Qué parte del crecimiento viene de los precios de las exportaciones y qué parte de la productividad?
+3. ¿Qué brechas persisten en educación, infraestructura e informalidad?
+
+::: {.callout-note title="Ejemplo para el Perú: cómo leer un dato de crecimiento"}
+El crecimiento de **3,44 % en 2025** y la proyección del FMI de **2,8 % para 2026**[^1] son datos de ciclo. Para evaluar la convergencia hay que mirar décadas, no años. Un año de 3,4 % por precios altos de los metales dice poco sobre la tendencia de largo plazo, y una serie larga de crecimiento per cápita frente a la de países de referencia sí informa.
+:::
+
+### 3.2 Cómo replicar el análisis
+
+Una regresión de convergencia para el Perú puede hacerse con la *Penn World Table* y variables de capital humano e instituciones. Conviene verificar los resultados con varias muestras y períodos.
+
+## Conclusiones
+
+**Aspectos positivos.** La evidencia disciplina a la teoría: la convergencia es condicional y las instituciones y el capital humano importan.
+
+**Limitaciones.** Las regresiones entre países tienen problemas de causalidad y de robustez, y no sustituyen a los estudios de caso.
+
+## Ejercicios
+
+1. Con $\beta=1{,}5\,\%$, ¿en cuántos años se cierra la mitad de la brecha?
+2. ¿Qué diferencia hay entre convergencia absoluta y condicional?
+3. ¿Por qué un crecimiento alto en un año no demuestra convergencia?
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Economía peruana registró un crecimiento de 3,44 % anual al cierre del 2025» (<https://elperuano.pe/noticia/289262-economia-peruana-registro-un-crecimiento-de-344-anual-al-cierre-del-2025>) y FMI, declaración final del Artículo IV de 2026 (<https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>). Datos a noviembre de 2026.

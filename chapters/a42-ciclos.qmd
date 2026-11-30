@@ -2,24 +2,85 @@
 title: "A42. Ciclos económicos"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+Los **ciclos económicos** son las fluctuaciones del producto en torno a su tendencia. Su estudio separa el **producto potencial** (tendencia) de la **brecha del producto** (ciclo), una variable clave para decidir la política económica.
+
+El tema responde a tres preguntas: cómo se mide el ciclo, qué lo causa y qué lugar ocupa la economía peruana en la fase actual.
+
+## 1. Medición del ciclo
+
+### 1.1 Brecha del producto
+
+$$
+\text{brecha}_t = \frac{Y_t - Y_t^{*}}{Y_t^{*}}
+$$
+
+con $Y^*$ el producto potencial. Una brecha positiva indica sobrecalentamiento, y una negativa, holgura. El producto potencial no se observa y debe estimarse.
+
+### 1.2 El filtro de Hodrick-Prescott
+
+El filtro HP separa tendencia $\tau_t$ y ciclo minimizando:
+
+$$
+\sum_t (y_t - \tau_t)^2 + \lambda \sum_t \big[(\tau_{t+1}-\tau_t)-(\tau_t-\tau_{t-1})\big]^2
+$$
+
+con $\lambda=100$ para datos anuales y 1 600 para trimestrales.
+
+::: {.callout-tip title="Ejercicio ilustrativo: ciclo de una serie hipotética"}
+Una serie hipotética de PBI real anual (índice) para 12 años y su descomposición con el filtro HP ($\lambda=100$):
+
+| Año | PBI | Tendencia | Ciclo (%) |
+|---|---|---|---|
+| 1 | 100,0 | 101,1 | −1,05 |
+| 2 | 103,0 | 103,2 | −0,20 |
+| 3 | 106,5 | 105,4 | 1,04 |
+| 4 | 109,0 | 107,6 | 1,29 |
+| 5 | 108,0 | 109,8 | −1,68 |
+| 6 | 112,0 | 112,1 | −0,07 |
+| 7 | 116,0 | 114,4 | 1,43 |
+| 8 | 118,0 | 116,7 | 1,15 |
+| 9 | 117,5 | 119,0 | −1,24 |
+| 10 | 120,0 | 121,3 | −1,10 |
+| 11 | 124,0 | 123,7 | 0,20 |
+| 12 | 126,5 | 126,2 | 0,23 |
+
+Los años 1, 2, 5, 9 y 10 son de brecha negativa, y los años 3, 4, 7 y 8, de brecha positiva. El filtro tiene un **problema de extremos**: las estimaciones de los últimos años son menos fiables porque se revisan al llegar datos nuevos.
 :::
 
-## Ejemplo peruano previsto
+## 2. Causas del ciclo
 
-Ciclo del PBI peruano, términos de intercambio y filtro HP sobre series del BCRP/INEI.
+- **Choques de demanda**: confianza, política fiscal o monetaria, demanda externa.
+- **Choques de oferta**: clima, precios de insumos y tecnología.
+- **Ciclo de precios de commodities**: relevante en economías exportadoras de materias primas.
 
-## Estructura del tema
+Las economías pequeñas y abiertas reciben choques externos, y los **términos de intercambio** explican buena parte de su ciclo.
 
-Cada tema sigue la plantilla del libro:
+## 3. El ciclo en el Perú
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+::: {.callout-note title="Ejemplo para el Perú: expansión continua"}
+Según el INEI, el PBI creció **3,44 % en 2025** y acumuló **24 meses de expansión continua** a diciembre de 2025, con un crecimiento de 3,83 % interanual en ese mes. El FMI proyectó un crecimiento de **2,8 % para 2026**.[^1]
 
-## Referencia al capítulo original
+Con estos datos se puede leer la fase del ciclo: el paso de 3,44 % en 2025 a una proyección de 2,8 % para 2026 indica una desaceleración. Si el crecimiento potencial fuese de alrededor de 2,5 %, la economía seguiría con una brecha ligeramente positiva, aunque cada vez menor. Es un supuesto ilustrativo, porque el crecimiento potencial debe estimarse.
+:::
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A42. Ciclos económicos](https://librovol1.arturolorenzo.com/chapters/a42-ciclos.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+### 3.1 Política contracíclica
+
+La política fiscal y la monetaria deberían ser contracíclicas: restrictivas en la expansión y expansivas en la recesión. Para eso son útiles los estabilizadores automáticos y las reglas fiscales con componente cíclico.
+
+## Conclusiones
+
+**Aspectos positivos.** Medir el ciclo da una referencia de la posición de la economía y ayuda a calibrar la política.
+
+**Limitaciones.** El producto potencial no se observa y su estimación se revisa. Distintos métodos dan brechas diferentes.
+
+## Ejercicios
+
+1. Calcula la brecha si $Y=103$ e $Y^*=100$.
+2. ¿Por qué el filtro HP es poco fiable al final de la muestra?
+3. Explica por qué los términos de intercambio importan para el ciclo peruano.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Economía peruana registró un crecimiento de 3,44 % anual al cierre del 2025» (<https://elperuano.pe/noticia/289262-economia-peruana-registro-un-crecimiento-de-344-anual-al-cierre-del-2025>) y FMI, declaración final del Artículo IV de 2026 (<https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>). Datos a noviembre de 2026.

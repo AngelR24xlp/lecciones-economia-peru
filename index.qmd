@@ -7,7 +7,7 @@ title: "Prefacio"
 Este libro adapta al contexto peruano el manual abierto [*Lecciones de economía general e internacional*](https://librovol1.arturolorenzo.com/) de Arturo Lorenzo. Conserva su ordenación en dos partes y sus bloques conceptuales, y sustituye la perspectiva española y europea por **ejemplos prácticos con datos y casos del Perú**: el BCRP, el INEI, el MEF, la SBS, los organismos reguladores, la agroexportación, la minería y los tratados comerciales del país.
 
 ::: {.callout-important title="Estado de la obra"}
-Es una **primera versión en construcción**. Se publican el índice completo y **nueve capítulos redactados**; el resto son esqueletos con el ejemplo peruano previsto. Los capítulos nuevos son texto propio: no reproducen el del libro original.
+Es una **primera versión en construcción**. Se publican el índice completo y **21 capítulos redactados**; el resto son esqueletos con el ejemplo peruano previsto. Los capítulos nuevos son texto propio: no reproducen el del libro original.
 :::
 
 ## Cómo está organizado el libro
@@ -33,10 +33,22 @@ Cada capítulo sigue una plantilla estable:
 |---|---|
 | [A8. Teoría de la demanda del consumidor](chapters/a08-consumidor.qmd) | Hogar limeño ante el alza de alimentos; IGV |
 | [A20. Regulación](chapters/a20-regulacion.qmd) | OSIPTEL, OSITRAN, SUNASS y OSINERGMIN; tarifas con tope de precios |
+| [A29. Modelos de horizonte infinito y generaciones solapadas](chapters/a29-mhi-mgs.qmd) | ONP frente a AFP: cuánto acumula un aporte del 10 % |
 | [A30. Magnitudes macroeconómicas y contabilidad nacional](chapters/a30-magnitudes-cn.qmd) | PBI 2025 y balanza comercial |
+| [A32. Precios y output en economía abierta](chapters/a32-precios-output.qmd) | Traspaso de la apreciación del sol a la inflación |
+| [A33. Teorías de demanda de consumo](chapters/a33-demanda-consumo.qmd) | Retiros extraordinarios de las AFP |
+| [A34. Teorías de demanda de inversión](chapters/a34-demanda-inversion.qmd) | Costo de uso del capital y construcción a fines de 2025 |
+| [A35. Teorías de la demanda de dinero](chapters/a35-demanda-dinero.qmd) | Dolarización y pagos digitales; Baumol-Tobin |
 | [A36. Política monetaria I](chapters/a36-politica-monetaria-i.qmd) | Metas de inflación del BCRP y tasa de referencia de noviembre de 2026 |
+| [A37. Política monetaria II](chapters/a37-politica-monetaria-ii.qmd) | Traspaso del alza de 25 pb de noviembre de 2026 |
+| [A38. Política fiscal, crecimiento y ahorro](chapters/a38-politica-fiscal.qmd) | Multiplicador y costo de la consolidación fiscal |
 | [A39. Déficit público](chapters/a39-deficit.qmd) | Regla fiscal peruana y dinámica de la deuda |
+| [A40. Interrelación de políticas macroeconómicas](chapters/a40-interrelacion.qmd) | Policy mix 2026 con un IS-LM numérico |
 | [A41. Inflación](chapters/a41-inflacion.qmd) | IPC de Lima Metropolitana, octubre de 2026 |
+| [A42. Ciclos económicos](chapters/a42-ciclos.qmd) | Brecha del producto y filtro HP; 24 meses de expansión |
+| [A43. Crecimiento económico exógeno](chapters/a43-crecimiento-i.qmd) | Solow y contabilidad del crecimiento con el PBI de 2025 |
+| [A44. Crecimiento económico endógeno](chapters/a44-crecimiento-ii.qmd) | Modelo AK y retornos a la educación |
+| [A45. Evidencia empírica sobre el crecimiento](chapters/a45-crecimiento-empirica.qmd) | Convergencia y cómo leer el crecimiento peruano |
 | [B2. Decisiones de inversión](chapters/b02-inversion.qmd) | VAN y TIR de un proyecto agroexportador |
 | [B5. Teoría del comercio internacional](chapters/b05-tnc-comercio.qmd) | Exportaciones peruanas 2025: precios frente a volumen |
 | [B15. Regímenes cambiarios](chapters/b15-regimenes-cambiarios.qmd) | Flotación administrada y compras de dólares del BCRP |

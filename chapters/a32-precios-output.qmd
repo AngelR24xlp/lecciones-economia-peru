@@ -2,24 +2,81 @@
 title: "A32. Precios y output en economía abierta"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+En una economía abierta, el tipo de cambio, el comercio y los flujos de capital afectan a los precios y a la producción. El modelo **Mundell-Fleming** extiende el IS-LM a un país pequeño con movilidad de capitales, y la **ecuación de traspaso** (*pass-through*) mide cuánto de una variación del tipo de cambio llega a los precios.
+
+El tema responde a tres preguntas: qué política es eficaz según el régimen cambiario, cómo se transmite el tipo de cambio a los precios y qué ocurre cuando el sol se aprecia o se deprecia.
+
+## 1. El modelo Mundell-Fleming
+
+### 1.1 Curvas
+
+Con perfecta movilidad de capitales, la tasa de interés interna se iguala a la externa $i = i^*$. Las curvas son:
+
+- **IS**: $Y = C + I + G + NX(e)$, con $NX$ creciente en el tipo de cambio real.
+- **LM**: demanda de dinero igual a la oferta.
+- **BP**: horizontal en $i^*$.
+
+### 1.2 Resultados según el régimen
+
+| Política | Tipo de cambio flexible | Tipo de cambio fijo |
+|---|---|---|
+| Fiscal expansiva | Ineficaz sobre $Y$ (se aprecia la moneda y cae $NX$) | Eficaz |
+| Monetaria expansiva | Eficaz (se deprecia la moneda y sube $NX$) | Ineficaz |
+
+El Perú tiene un régimen flexible con intervención (véase [B15](b15-regimenes-cambiarios.qmd)), por eso la política monetaria conserva su eficacia.
+
+## 2. Precios: el traspaso del tipo de cambio
+
+### 2.1 La ecuación
+
+La inflación de bienes comerciables depende de la variación del tipo de cambio:
+
+$$
+\pi^{T} = \pi^{*} + \lambda\,\Delta e
+$$
+
+donde $\lambda\in[0,1]$ es el coeficiente de traspaso. La inflación general es un promedio ponderado:
+
+$$
+\pi = \omega\,\pi^{T} + (1-\omega)\,\pi^{NT}
+$$
+
+con $\omega$ el peso de los bienes comerciables.
+
+### 2.2 Aplicación
+
+::: {.callout-note title="Ejemplo para el Perú: la apreciación del sol"}
+Al 19 de febrero de 2026, el sol se había apreciado **9,02 %** en los últimos 12 meses.[^1] Para ver su efecto sobre la inflación, tomamos parámetros **ilustrativos**: peso de los bienes comerciables $\omega=0{,}35$ y traspaso $\lambda=0{,}15$.
+
+$$\Delta\pi \approx \omega\,\lambda\,\Delta e = 0{,}35\times0{,}15\times(-9{,}02\,\%) \approx -0{,}47\ \text{puntos}$$
+
+La apreciación habría restado casi medio punto porcentual a la inflación anual. Con un traspaso mayor (por ejemplo, 0,30), el efecto se duplicaría. El resultado depende mucho de $\lambda$, que se estima con datos y cambia con la credibilidad del banco central y el grado de dolarización.
 :::
 
-## Ejemplo peruano previsto
+## 3. Efectos sobre el producto
 
-Modelo Mundell-Fleming y traspaso del tipo de cambio a precios en el Perú.
+### 3.1 Canal de comercio
 
-## Estructura del tema
+Una depreciación real abarata las exportaciones y encarece las importaciones. Según la **condición Marshall-Lerner**, mejora la balanza comercial si la suma de las elasticidades de exportaciones e importaciones supera 1.
 
-Cada tema sigue la plantilla del libro:
+### 3.2 Canal financiero
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+Con deudas en dólares, una depreciación encarece el servicio de la deuda y puede reducir el gasto (efecto hoja de balance). Es el motivo por el que, en economías parcialmente dolarizadas, el efecto neto sobre el producto puede ser menor del esperado.
 
-## Referencia al capítulo original
+## Conclusiones
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A32. Precios y output en economía abierta](https://librovol1.arturolorenzo.com/chapters/a32-precios-output.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+**Aspectos positivos.** Mundell-Fleming resume en un esquema simple las implicaciones del régimen cambiario. El traspaso permite cuantificar el canal del tipo de cambio sobre la inflación.
+
+**Limitaciones.** El modelo supone precios fijos y movilidad perfecta de capitales. El traspaso no es constante y cambia con el ciclo y la política monetaria.
+
+## Ejercicios
+
+1. Con $\omega=0{,}40$ y $\lambda=0{,}20$, calcula el efecto sobre la inflación de una depreciación de 10 %.
+2. ¿Por qué la política fiscal es ineficaz con tipo de cambio flexible y perfecta movilidad de capitales?
+3. Explica el efecto hoja de balance.
+
+## Fuentes de datos
+
+[^1]: El Peruano, «El sol se aprecia 9,02 % frente al dólar en un año». <https://www.elperuano.pe/noticia/289590-el-sol-se-aprecia-902-frente-al-dolar-en-un-ano>. Datos a noviembre de 2026; cifra al 19 de febrero de 2026.

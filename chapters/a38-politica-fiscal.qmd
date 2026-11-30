@@ -2,24 +2,76 @@
 title: "A38. Política fiscal, crecimiento y ahorro"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+La **política fiscal** usa el gasto público y los impuestos para estabilizar el ciclo, financiar bienes públicos y redistribuir. Su efecto sobre la producción se mide con el **multiplicador fiscal**, y su efecto de largo plazo, con el ahorro y el crecimiento.
+
+El tema responde a tres preguntas: cuánto aumenta el producto cuando sube el gasto público, cómo afecta la política fiscal al ahorro y al crecimiento, y qué particularidades tiene el caso peruano.
+
+## 1. El multiplicador
+
+### 1.1 Economía abierta con impuestos
+
+Con propensión marginal a consumir $c$, tasa impositiva $t$ y propensión marginal a importar $m$:
+
+$$
+k = \frac{1}{1 - c\,(1-t) + m}
+$$
+
+Los impuestos y las importaciones son **filtraciones**: reducen el multiplicador.
+
+::: {.callout-tip title="Cálculo (parámetros ilustrativos)"}
+Con $c=0{,}7$, $t=0{,}2$ y $m=0{,}25$:
+
+$$k = \frac{1}{1-0{,}56+0{,}25} \approx 1{,}45$$
+
+Un aumento del gasto equivalente a 1 % del PBI eleva el producto en unos 1,45 %. En una economía cerrada ($m=0$), el multiplicador sería $1/0{,}44 \approx 2{,}27$. La apertura comercial lo reduce.
 :::
 
-## Ejemplo peruano previsto
+### 1.2 Factores que lo modifican
 
-Canon minero, presupuesto por resultados y multiplicador del gasto público.
+El multiplicador es menor si hay expulsión (*crowding out*) de la inversión privada, si el tipo de cambio es flexible (véase [A32](a32-precios-output.qmd)) y si el gasto se filtra a importaciones. Es mayor en recesiones, cuando hay recursos ociosos.
 
-## Estructura del tema
+## 2. Ahorro, crecimiento y calidad del gasto
 
-Cada tema sigue la plantilla del libro:
+### 2.1 Efectos de largo plazo
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+El déficit financia gasto presente con impuestos futuros y puede reducir el ahorro nacional. Pero el gasto en capital humano e infraestructura eleva la productividad futura. Importa por tanto la **composición** del gasto, no solo su nivel.
 
-## Referencia al capítulo original
+### 2.2 Equivalencia ricardiana
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A38. Política fiscal, crecimiento y ahorro](https://librovol1.arturolorenzo.com/chapters/a38-politica-fiscal.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+Si los hogares anticipan los impuestos futuros y ahorran más, un recorte de impuestos no estimula el consumo. Con restricciones de liquidez y horizonte finito, la equivalencia falla (véase [A29](a29-mhi-mgs.qmd)).
+
+## 3. El caso peruano
+
+### 3.1 Regla fiscal y consolidación
+
+La política fiscal peruana opera con reglas que limitan el déficit. En 2025, el déficit fiscal fue de **2,2 % del PBI**, el valor de la meta tras dos años de incumplimiento. El FMI estimó que hacia 2028 haría falta una consolidación de alrededor de **0,9 % del PBI** para cumplir la meta de mediano plazo.[^1]
+
+::: {.callout-tip title="Cálculo: ¿cuánto cuesta la consolidación en producto?"}
+Una consolidación de 0,9 % del PBI, con un multiplicador de 1,45 (ilustrativo), restaría hasta:
+
+$$0{,}9\times1{,}45\approx 1{,}3 \text{ puntos de PBI}$$
+
+repartidos en varios años. Si se hace en tres años, el costo es de unos 0,4 puntos de crecimiento al año. Un recorte de inversión pública, con multiplicador mayor, costaría más que uno de gasto corriente de baja productividad.
+:::
+
+### 3.2 Transferencias a gobiernos subnacionales
+
+Parte de los ingresos de las actividades extractivas se transfiere a los gobiernos regionales y locales (canon). Esto reparte los ingresos de los recursos naturales, pero depende de los precios de los minerales y de la capacidad de ejecución del gasto de cada gobierno.
+
+## Conclusiones
+
+**Aspectos positivos.** El multiplicador permite estimar el efecto de una medida, y la regla fiscal da disciplina.
+
+**Limitaciones.** El multiplicador cambia con el ciclo y la composición del gasto. Cumplir la regla puede lograrse recortando la inversión, con costos de largo plazo.
+
+## Ejercicios
+
+1. Calcula el multiplicador con $c=0{,}8$, $t=0{,}25$ y $m=0{,}3$.
+2. ¿Por qué un multiplicador es menor en una economía abierta?
+3. ¿Qué gasto recortarías para consolidar con el menor costo de producto y por qué?
+
+## Fuentes de datos
+
+[^1]: El Peruano, «Gobierno baja déficit fiscal a 2,2 % del PBI en el 2025» (<https://elperuano.pe/noticia/287735-gobierno-baja-deficit-fiscal-a-22-del-pbi-en-el-2025>) y FMI, declaración final del Artículo IV de 2026 (<https://www.imf.org/es/news/articles/2026/03/25/mcs-03262026-peru-staff-concluding-statement-of-the-2026-article-iv-mission>). Datos a noviembre de 2026.

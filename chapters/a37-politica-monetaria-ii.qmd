@@ -2,24 +2,76 @@
 title: "A37. Política monetaria II: transmisión y efectos"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+El **mecanismo de transmisión** describe cómo una decisión del banco central sobre la tasa de interés llega a la producción y a los precios. El efecto no es inmediato ni automático, y varía con la estructura financiera del país.
+
+El tema responde a tres preguntas: por qué canales actúa la política monetaria, cuánto se traslada la tasa de referencia a las tasas del mercado y cuál es el efecto final sobre la producción y la inflación.
+
+## 1. Canales de transmisión
+
+- **Tasas de interés**: una tasa de referencia mayor encarece el crédito, reduce el consumo y la inversión.
+- **Crédito**: afecta a la oferta de crédito bancario y a la hoja de balance de los prestatarios.
+- **Tipo de cambio**: una tasa mayor tiende a apreciar la moneda, lo que abarata las importaciones y baja la inflación (véase [A32](a32-precios-output.qmd)).
+- **Expectativas**: la comunicación del banco central moldea las expectativas de inflación.
+- **Precios de activos**: tasas más altas bajan el valor de bonos y acciones y reducen la riqueza.
+
+## 2. Traspaso de la tasa de referencia
+
+### 2.1 El traspaso a las tasas del mercado
+
+La tasa que paga una empresa o un hogar no es la de referencia, sino:
+
+$$
+i^{prest} = i^{ref} + \text{margen}
+$$
+
+El traspaso $\theta$ mide cuánto de una variación de $i^{ref}$ llega a $i^{prest}$. Es mayor en el crédito a corto plazo de grandes empresas y menor en los hogares y las microempresas.
+
+::: {.callout-note title="Ejemplo para el Perú: el alza de noviembre de 2026"}
+El 12 de noviembre de 2026, el BCRP elevó la tasa de referencia de 4,25 % a 4,50 %, un aumento de **25 puntos básicos**.[^1] Con un traspaso **ilustrativo** de $\theta=0{,}6$, la tasa de préstamos de corto plazo subiría:
+
+$$\Delta i^{prest} = 0{,}6\times25 = 15 \text{ puntos básicos}$$
+
+En un préstamo de S/ 100 000 a un año, el costo adicional es de unos S/ 150 al año. El efecto individual es pequeño. Lo relevante es el efecto agregado y el mensaje sobre la inflación y las expectativas.
 :::
 
-## Ejemplo peruano previsto
+## 3. Efectos sobre el producto y la inflación
 
-Canal del crédito y de las expectativas: tasas bancarias frente a la tasa de referencia.
+### 3.1 Rezagos
 
-## Estructura del tema
+La política monetaria actúa con rezagos largos y variables: el efecto sobre la producción tarda entre varios trimestres, y el efecto sobre la inflación, más. Por eso el banco central decide con proyecciones, no con la inflación observada.
 
-Cada tema sigue la plantilla del libro:
+### 3.2 Magnitud
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+Una forma simple de verlo es una IS con sensibilidad $b$ a la tasa real:
 
-## Referencia al capítulo original
+$$
+\Delta Y = -\,\kappa\,b\,\Delta r
+$$
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A37. Política monetaria II: transmisión y efectos](https://librovol1.arturolorenzo.com/chapters/a37-politica-monetaria-ii.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+con $\kappa$ el multiplicador. Cuanto menor es el traspaso y mayor la dolarización, menor es $b$ efectivo.
+
+::: {.callout-tip title="Ejercicio ilustrativo"}
+Con $\kappa=2{,}27$, $b=20$ (en miles de millones de soles por punto de tasa) y $\Delta r=0{,}15$ puntos:
+
+$$\Delta Y = -2{,}27\times20\times0{,}15 \approx -6{,}8 \text{ (miles de millones de S/)}$$
+
+Sobre un PBI ilustrativo de 800, es una caída de 0,85 %. Es una cifra de ejemplo, no una estimación para el Perú.
+:::
+
+## Conclusiones
+
+**Aspectos positivos.** Distinguir los canales ayuda a anticipar qué parte de una decisión llega a la economía y cuándo.
+
+**Limitaciones.** Los rezagos y los parámetros son inciertos, y los canales cambian con la estructura financiera, con la informalidad y con la dolarización.
+
+## Ejercicios
+
+1. Con $\theta=0{,}8$, ¿cuánto sube la tasa de préstamos si la tasa de referencia sube 50 puntos básicos?
+2. ¿Por qué la política monetaria se decide con proyecciones?
+3. Explica el canal del tipo de cambio.
+
+## Fuentes de datos
+
+[^1]: Andina, «BCR eleva tasa de interés de referencia a 4,50 % por inflación». <https://andina.pe/agencia/noticia-bcr-eleva-tasa-interes-referencia-a-450-inflacion-1099738.aspx>. Datos a noviembre de 2026.

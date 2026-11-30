@@ -7,8 +7,8 @@ Manual de Lecciones de economía general e internacional en base a las fuentes d
 Primera versión en construcción.
 
 - **88 temas** en el índice (sin A31 y B40, igual que el original).
-- **9 capítulos redactados**: A8, A20, A30, A36, A39, A41, B2, B5 y B15.
-- 79 capítulos son esqueletos con el ejemplo peruano previsto.
+- **21 capítulos redactados**: A8, A20, B2, B5 y B15, y todo el bloque de Macroeconomía (A29 a A45).
+- 67 capítulos son esqueletos con el ejemplo peruano previsto.
 
 ## Cómo compilar
 

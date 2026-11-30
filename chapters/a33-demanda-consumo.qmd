@@ -2,24 +2,73 @@
 title: "A33. Teorías de demanda de consumo"
 ---
 
-::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+## Introducción
+
+El consumo es el mayor componente del gasto. Las teorías del consumo explican cómo depende de la renta, de la riqueza y de las expectativas. De ellas depende la eficacia de los estímulos fiscales y de las transferencias.
+
+El tema responde a tres preguntas: cuánto del ingreso adicional se consume, por qué el consumo es más estable que el ingreso y qué ocurre con los retiros extraordinarios de fondos de pensiones.
+
+## 1. La función keynesiana
+
+### 1.1 La propensión marginal a consumir
+
+Keynes plantea:
+
+$$
+C = C_0 + c\,Y_d, \qquad 0<c<1
+$$
+
+donde $c$ es la **propensión marginal a consumir** (PMC) y $Y_d$ la renta disponible. Es la base del multiplicador (véase [A38](a38-politica-fiscal.qmd)).
+
+### 1.2 Críticas
+
+La evidencia de largo plazo muestra un cociente consumo/renta estable, mientras que los datos de corte transversal muestran una PMC menor entre los hogares ricos. La teoría keynesiana simple no reconcilia ambos hechos.
+
+## 2. Ingreso permanente y ciclo vital
+
+### 2.1 Hipótesis del ingreso permanente (Friedman)
+
+El hogar consume una fracción de su **ingreso permanente**, el valor anualizado de sus ingresos futuros. Un ingreso transitorio apenas altera el consumo. Con horizonte infinito y tasa $r$, un aumento transitorio de riqueza $\Delta W$ eleva el consumo en:
+
+$$
+\Delta C = \frac{r}{1+r}\,\Delta W
+$$
+
+### 2.2 Ciclo vital (Modigliani)
+
+Los hogares ahorran en la etapa activa para mantener el consumo en la vejez. El ahorro agregado depende de la estructura demográfica y del crecimiento.
+
+### 2.3 Restricciones de liquidez
+
+Si los hogares no pueden pedir prestado, el consumo depende de la renta corriente aunque sean racionales. La proporción de hogares con restricciones eleva la PMC agregada.
+
+## 3. Aplicación: retiros de fondos de pensiones
+
+::: {.callout-note title="Ejemplo para el Perú: retiros extraordinarios de las AFP"}
+Entre 2020 y 2022, el Congreso aprobó varios retiros extraordinarios de los fondos privados de pensiones, para aliviar los efectos de la pandemia. Es un experimento natural sobre la teoría del consumo: un aumento de liquidez de una sola vez.
+
+Con un retiro **ilustrativo** de S/ 20 000 por afiliado:
+
+| Teoría | Respuesta del consumo | Cálculo |
+|---|---|---|
+| Keynesiana (PMC = 0,8) | +S/ 16 000 | $0{,}8\times20\,000$ |
+| Ingreso permanente ($r=4\,\%$) | +S/ 769 por año | $\frac{0{,}04}{1{,}04}\times20\,000$ |
+
+La teoría del ingreso permanente anticipa un efecto pequeño, pues el retiro solo cambia la composición de la riqueza (de fondo a efectivo). Si los hogares tienen restricciones de liquidez, la respuesta se acerca a la keynesiana. Las dos cifras son los extremos de referencia: la respuesta real hay que medirla con datos de consumo y de encuestas de hogares, como la ENAHO.
 :::
 
-## Ejemplo peruano previsto
+### 3.1 Implicaciones
 
-Consumo y remesas; efecto de los retiros de fondos de AFP sobre el consumo.
+Un retiro reduce el ahorro previsional futuro. Un efecto transitorio sobre el consumo se paga con pensiones menores, un costo que no aparece en los datos de consumo de ese año.
 
-## Estructura del tema
+## Conclusiones
 
-Cada tema sigue la plantilla del libro:
+**Aspectos positivos.** Las teorías permiten pronosticar el efecto de una transferencia o de un cambio de impuestos y explican por qué unas medidas son más eficaces que otras.
 
-1. Introducción.
-2. Sección 1: concepto y teoría.
-3. Sección 2: desarrollo formal o institucional.
-4. Sección 3: evidencia empírica y aplicación al Perú.
-5. Conclusiones: aspectos positivos y limitaciones.
+**Limitaciones.** La PMC varía según el hogar y el contexto. La evidencia sobre las restricciones de liquidez y sobre la miopía complica las predicciones.
 
-## Referencia al capítulo original
+## Ejercicios
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A33. Teorías de demanda de consumo](https://librovol1.arturolorenzo.com/chapters/a33-demanda-consumo.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
+1. Con $r=5\,\%$ y una transferencia única de S/ 1 000, ¿cuánto sube el consumo anual según el ingreso permanente?
+2. ¿Por qué una PMC alta eleva el multiplicador?
+3. Explica por qué un retiro de pensiones puede aumentar el consumo hoy y reducir el bienestar futuro.
