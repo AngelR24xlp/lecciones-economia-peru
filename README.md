@@ -1,6 +1,6 @@
 # Lecciones de economía general e internacional: edición Perú
 
-Adaptación al contexto peruano del manual abierto [*Lecciones de economía general e internacional*](https://librovol1.arturolorenzo.com/) de Arturo Lorenzo. Conserva el índice y la plantilla de cada tema, y sustituye los ejemplos por casos y datos del Perú (BCRP, INEI, MEF, SBS, organismos reguladores, agroexportación y minería).
+Manual de Lecciones de economía general e internacional*](https://librovol1.arturolorenzo.com/) de Arturo Lorenzo. Conserva el índice y la plantilla de cada tema, y sustituye los ejemplos por casos y datos del Perú (BCRP, INEI, MEF, SBS, organismos reguladores, agroexportación y minería).
 
 ## Estado
 
