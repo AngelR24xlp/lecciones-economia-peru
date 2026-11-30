@@ -3,10 +3,10 @@ title: "A1. Objeto y método de la ciencia económica"
 ---
 
 ::: {.callout-warning title="Capítulo en elaboración"}
-Este capítulo todavía es un esqueleto. Los capítulos ya redactados con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
+Los capítulos cuentan con ejemplos peruanos están marcados en el [índice de capítulos](../index.qmd#capítulos-redactados).
 :::
 
-## Ejemplo peruano previsto
+## Ejemplo
 
 Método económico aplicado a una pregunta de política peruana (p. ej., efecto de un cambio en el precio de los combustibles).
 
@@ -20,6 +20,4 @@ Cada tema sigue la plantilla del libro:
 4. Sección 3: evidencia empírica y aplicación al Perú.
 5. Conclusiones: aspectos positivos y limitaciones.
 
-## Referencia al capítulo original
 
-El tema equivalente del libro de Arturo Lorenzo se encuentra en [A1. Objeto y método de la ciencia económica](https://librovol1.arturolorenzo.com/chapters/a01-objeto-metodo.html). Esta adaptación no reproduce su texto; se redactará con contenido propio.
